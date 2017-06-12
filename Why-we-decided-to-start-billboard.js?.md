@@ -28,5 +28,5 @@ We started to solve below issues for the first release, and we worked very hard 
 - Optimize SVG node elements on generating chart
 - Document source code with [jsdoc](http://usejsdoc.org/)
 
-This is just the beginning, and we know that isn't really perfect.<br>
-But, with your attention and the participation, we believe going further.
+This is just the beginning, and we know that it isn't perfect.<br>
+But, with your attention and participation, we'll keep going further.
