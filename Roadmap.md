@@ -36,6 +36,6 @@ Using this tool will facilitate to create a chart to make easy to test and see t
 
 Implement interface easily adopting 3rd party extension/plugin.
 
-## Optimazing
+## Optimization
 - Make axis generation code lighter
 - Make lighter SVG nodes, generating only the necessaries
