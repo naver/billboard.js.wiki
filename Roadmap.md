@@ -32,7 +32,7 @@ Create a web based generator with options changing.<br>
 Using this tool will facilitate to create a chart to make easy to test and see the result on the fly.
 
 
-## Support on extension/plugin system
+## Support of extension/plugin system
 
 Implement interface easily adopting 3rd party extension/plugin.
 
