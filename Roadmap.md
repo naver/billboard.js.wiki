@@ -9,19 +9,19 @@ Add new options to bring more functionalities.
 
 The planned new options are:
 - Initialization callbacks:
-  - onbeforeinit
-  - onafterinit
+  - onbeforeinit ([#55](https://github.com/naver/billboard.js/issues/55))
+  - onafterinit ([#55](https://github.com/naver/billboard.js/issues/55))
 - Data value callbacks:
   - data.onmin / data.onmax ([#8](https://github.com/naver/billboard.js/issues/8))
 - To handle clippath on chart area
-  - axis.clippath
+  - axis.clippath ([#56](https://github.com/naver/billboard.js/issues/56))
 - To handle the position of the data label text
   - data.labels.position ([#21](https://github.com/naver/billboard.js/issues/21))
 - Make custom legend easy to implement
-  - legend.template
+  - legend.template ([#58](https://github.com/naver/billboard.js/issues/58))
 
 ## New chart types
-- Radar
+- Radar ([#59](https://github.com/naver/billboard.js/issues/59))
 - Bubble
 - Polar
 - more? ...
@@ -38,4 +38,4 @@ Implement interface easily adopting 3rd party extension/plugin.
 
 ## Optimization
 - Make axis generation code lighter
-- Make lighter SVG nodes, generating only the necessaries
+- Make lighter SVG nodes, generating only the necessaries  ([#36](https://github.com/naver/billboard.js/issues/36))
