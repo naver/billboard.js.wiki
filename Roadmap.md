@@ -22,7 +22,7 @@ The planned new options are:
 
 ## New chart types
 - Radar ([#59](https://github.com/naver/billboard.js/issues/59))
-- Candlestick
+- Candlestick ([#76](https://github.com/naver/billboard.js/issues/76))
 - Bubble
 - Polar
 - more? ...
