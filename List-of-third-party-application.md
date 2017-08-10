@@ -1,0 +1,15 @@
+These are list of third party applications built by the great community! :heart_eyes:
+> If you made one, please let us know.
+
+## Angular
+
+- [**angular-billboard**](https://github.com/akysil/angular-billboard) - billboard.js for Angular
+- [**ngx-billboard**](https://github.com/samiyev/ngx-billboard) - declarative Charting Framework for Angular2 and beyond!
+
+## htmlwidgets for R (R bindings)
+
+- [**billboard**](https://github.com/JohnCoene/billboard) - htmlwidget for billboard.js
+   
+## Web Component
+
+- [**&lt;billboard-charts>**](https://github.com/bahrus/billboard-charts) - web component wrapper
