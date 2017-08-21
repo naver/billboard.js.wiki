@@ -9,6 +9,7 @@ These are list of third party applications built by the great community! :heart_
 ## htmlwidgets for R (R bindings)
 
 - [**billboard**](https://github.com/JohnCoene/billboard) - htmlwidget for billboard.js
+- [**billboarder**](https://github.com/dreamRs/billboarder) - Htmlwidget for billboard.js
    
 ## Web Component
 
