@@ -10,6 +10,9 @@ These are list of third party applications built by the great community! :heart_
 
 - [**billboard**](https://github.com/JohnCoene/billboard) - htmlwidget for billboard.js
 - [**billboarder**](https://github.com/dreamRs/billboarder) - Htmlwidget for billboard.js
+
+## React
+- [**react-billboard.js**](https://github.com/my8bit/react-billboard.js)
    
 ## Web Component
 
