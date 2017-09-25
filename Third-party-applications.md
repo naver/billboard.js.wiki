@@ -20,4 +20,4 @@ These are list of third party applications built by the great community! :heart_
 - [**&lt;billboard-charts>**](https://github.com/bahrus/billboard-charts) - web component wrapper
 
 ## Frameworks, Libraries or Components
-- [metal-charts](https://github.com/metal/metal-charts) - Metal.js wrapper for D3 and billboard.js
+- [**metal-charts**](https://github.com/metal/metal-charts) - Metal.js wrapper for D3 and billboard.js
