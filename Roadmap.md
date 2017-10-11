@@ -11,7 +11,7 @@ Add new useful options to bring more functionalities.
 - Multiple Axis ([#98](https://github.com/naver/billboard.js/issues/98))
 
 ## New chart types
-- Bubble
+- Bubble ([#163](https://github.com/naver/billboard.js/issues/163))
 - Radar ([#59](https://github.com/naver/billboard.js/issues/59))
 - Zoomable Treemap ([#123](https://github.com/naver/billboard.js/issues/123))
 - Candlestick ([#76](https://github.com/naver/billboard.js/issues/76))
