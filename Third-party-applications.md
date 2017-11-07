@@ -14,6 +14,9 @@ These are list of third party applications built by the great community! :heart_
 ## React
 - [**react-billboard.js**](https://github.com/my8bit/react-billboard.js)
 - [**react-billboardjs**](https://github.com/planttheidea/react-billboardjs)
+
+## Vue.js
+- [**vue-billboard**](https://github.com/meman/vue-billboard)
    
 ## Web Component
 
