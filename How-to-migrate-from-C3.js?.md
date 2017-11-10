@@ -18,8 +18,8 @@ Here is the step by step guide for migration
 
 <!-- Change to -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/4.9.1/d3.js"></script>
-<script src="billboard.js"></script>
-<link rel="stylesheet" href="billboard.css">
+<script src="$YOUR_PATH/billboard.js"></script>
+<link rel="stylesheet" href="$YOUR_PATH/billboard.css">
 ```
 
 ## Step 2
