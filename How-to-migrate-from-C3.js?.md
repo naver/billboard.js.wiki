@@ -1,9 +1,9 @@
 ## What are the changes?
 
-- Basically there's no big differences, except namespace and few option name changes.
-- Every interfaces are exactly same as C3.js.
+- Basically there are no big difference, except namespace and few option name changes.
+- Every interface is identical to those in C3.js'.
 
-Here is the step by step guide for migration
+Here is a step by step guide for migration
 
 ## Step 1
 
@@ -25,7 +25,7 @@ Here is the step by step guide for migration
 ## Step 2
 
 - Change the namespace of your generation code from `c3` to `bb`.
-- Almost of the options are exactly same as before. (Check **[Step 5](#step-5)** for options name changes)
+- Almost all of the options are identical to the ones before. (Check **[Step 5](#step-5)** for options name changes)
 
 ```js
 // Your code
@@ -88,7 +88,7 @@ Change generation options if they are used.
 
 ## Step 6
 
-Other changes you might know.
+Other changes you might need to know.
 
 ### Removed `d3` member variable from ChartInternal class
 There's no reason to hold d3 reference within.<br>
@@ -125,8 +125,8 @@ var chart = bb.generate({
 
 
 ## Finished
-If you reviewed and applied all of the above steps, you've done! 
+If you have reviewed and applied all of the above steps, you're done! 
 
 > **Bear in mind:**<br>
-> Not every details are exactly same as C3.js, because there're changes caused by D3 v4 comparing the previous version.<br>
-> These differences will be taken in future consideration, if they are needed by the community.
+> Not every detail is exactly the same as C3.js', because there are changes caused by D3 v4 from the previous version.<br>
+> These differences will be taken ino future considerations, if needed by the community.
