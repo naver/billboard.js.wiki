@@ -19,7 +19,7 @@
 - [Compare the Best Javascript Chart Libraries of 2017](https://blog.sicara.com/compare-best-javascript-chart-libraries-2017-89fbe8cb112d)
 
 > <sup>(1)</sup> [I'm **switching over my charts from nvd3 to billboard.js** since the documentation of the API's is much more thorough.](https://github.com/naver/billboard.js/issues/166)<br>
-> <sup>(3)</sup> Indicators are measured at Nov. 1st
+> <sup>(3)</sup> Indicators are measured at Nov. 1st, 2017.
 
 ## Interface comparisons<sup>(2)</sup>
 > Click the library name to expand
