@@ -20,13 +20,13 @@ We also tried to contribute some new features, but soon figured out that the pro
 ## What is the goal of billboard.js?
 We worked very hard to solve the issues below for the first release.
 
-- Support D3 v4
-- Remove SVGPathSeg polyfill (due to removal from [Chrome 48](https://bugs.chromium.org/p/chromium/issues/detail?id=539385))
-- Mobile-friendly environment
-- Transition to ES6
-- Update build tools using [webpack](https://webpack.js.org/)
+- ~~Support D3 v4~~
+- ~~Remove SVGPathSeg polyfill (due to removal from [Chrome 48](https://bugs.chromium.org/p/chromium/issues/detail?id=539385))~~
+- ~~Mobile-friendly environment~~
+- ~~Transition to ES6~~
+- ~~Update build tools using [webpack](https://webpack.js.org/)~~
 - Optimization of SVG node elements on generating chart
-- Documentation of the source code with [jsdoc](http://usejsdoc.org/)
+- ~~Documentation of the source code with [jsdoc](http://usejsdoc.org/)~~
 
 This is just the beginning, and we know it isn't perfect.<br>
 But with your attention and participation, we'll keep going further.
