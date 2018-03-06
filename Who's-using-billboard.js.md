@@ -1,4 +1,4 @@
-List of [Companies](#companies), [Applications](#applications) and [Projects](#projects) using billboard.js :bar_chart::chart_with_upwards_trend:
+This is the curated list of [Companies](#companies), [Applications](#applications) and [Projects](#projects) using billboard.js :bar_chart::chart_with_upwards_trend:
 > Please let us know, if you're using it!
 
 ## Companies
