@@ -19,9 +19,6 @@ List of [Companies](#companies), [Applications](#applications) and [Projects](#p
 - #### [Architect API](https://architect-api.readthedocs.io)
   > Architect API is server-side of service modeling, management and visualization platform. Supports SaltStack, Ansible, Puppet, Chef, Terraform, AWS, OpeStack and Kubernetes. 
 
-- #### [clay-charts](https://github.com/liferay/clay/tree/master/packages/clay-charts)
-  > Metal.js wrapper for D3 and billboard.js
-
 ## Projects
 - #### [amsterdam-neerslag](https://amsterdam-neerslag.nl/)
   > [Current precipitation (raining) in Amsterdam, Netherlands](https://github.com/my8bit/amsterdam-neerslag)
