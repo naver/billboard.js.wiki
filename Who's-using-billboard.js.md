@@ -1,4 +1,4 @@
-List of Projects, Applications, and Companies Using billboard.js :bar_chart::chart_with_upwards_trend:
+List of Companies, Applications and Projects using billboard.js :bar_chart::chart_with_upwards_trend:
 > Please let us know, if you're using it!
 
 ## Companies
@@ -19,6 +19,7 @@ List of Projects, Applications, and Companies Using billboard.js :bar_chart::cha
 - #### [Architect API](https://architect-api.readthedocs.io)
   > Architect API is server-side of service modeling, management and visualization platform. Supports SaltStack, Ansible, Puppet, Chef, Terraform, AWS, OpeStack and Kubernetes. 
 
+## Projects
 - #### [amsterdam-neerslag](https://amsterdam-neerslag.nl/)
   > [Current precipitation (raining) in Amsterdam, Netherlands](https://github.com/my8bit/amsterdam-neerslag)
 
