@@ -13,8 +13,8 @@ These are list of third party applications built by the great community! :heart_
 - [**billboarder**](https://github.com/dreamRs/billboarder) - Htmlwidget for billboard.js
 
 ## React
-- [**react-billboard.js**](https://github.com/my8bit/react-billboard.js)
-- [**react-billboardjs**](https://github.com/planttheidea/react-billboardjs)
+- [**react-billboard.js**](https://github.com/my8bit/react-billboard.js) - React component for billboard.js
+- [**react-billboardjs**](https://github.com/planttheidea/react-billboardjs) - React component for the billboard.js charting library
 
 ## Vue.js
 - [**vue-billboard**](https://github.com/meman/vue-billboard)
