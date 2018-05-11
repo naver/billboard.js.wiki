@@ -4,10 +4,12 @@ These are rough future plans of new features and updates.
 > We're always welcoming that!
 
 ## New options/features
-
 Add new useful options to bring more functionalities.
 
 - Multiple Axis ([#98](https://github.com/naver/billboard.js/issues/98))
+
+## Theming
+- Provide theme style using different CSS ([#241](https://github.com/naver/billboard.js/issues/241))
 
 ## New chart types
 - Radar ([#59](https://github.com/naver/billboard.js/issues/59))
@@ -23,3 +25,7 @@ Implement interface easily adopting 3rd party extension/plugin.
 ## Optimization
 - Make axis generation code lighter
 - Make lighter SVG nodes, generating only the necessaries  ([#36](https://github.com/naver/billboard.js/issues/36))
+
+## Modularization
+- Make each files(divided according its functions) to be an independent module
+  - this can be used providing customized build (ex. if don't need use different types, can shrink the file size)
