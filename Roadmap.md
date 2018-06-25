@@ -12,7 +12,6 @@ Add new useful options to bring more functionalities.
 - Provide theme style using different CSS ([#241](https://github.com/naver/billboard.js/issues/241))
 
 ## New chart types
-- Radar ([#59](https://github.com/naver/billboard.js/issues/59))
 - Zoomable Treemap ([#123](https://github.com/naver/billboard.js/issues/123))
 - Candlestick ([#76](https://github.com/naver/billboard.js/issues/76))
 - Polar
