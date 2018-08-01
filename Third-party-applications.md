@@ -12,6 +12,10 @@ These are list of third party applications built by the great community! :heart_
 - [**billboard**](https://github.com/JohnCoene/billboard) - htmlwidget for billboard.js
 - [**billboarder**](https://github.com/dreamRs/billboarder) - Htmlwidget for billboard.js
 
+## Python
+
+- [**pybillboard_js**](https://github.com/eseunghwan/pybillboard-js) - simple python wrapper for naver billboard.js
+
 ## React
 - [**react-billboard.js**](https://github.com/my8bit/react-billboard.js) - React component for billboard.js
 - [**react-billboardjs**](https://github.com/planttheidea/react-billboardjs) - React component for the billboard.js charting library
