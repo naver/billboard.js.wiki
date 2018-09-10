@@ -1,7 +1,7 @@
 List of [Companies](#companies), [Applications](#applications) and [Projects](#projects) using billboard.js :bar_chart::chart_with_upwards_trend:
 > Please let us know, if you're using it!
 
-## Companies
+## Companies & Organizations
 
 - #### [inofix] [ch-inofix-data-manager](https://github.com/inofix/ch-inofix-data-manager/)
   > Ingest, manage and store data from web-enabled sensors.
@@ -11,6 +11,8 @@ List of [Companies](#companies), [Applications](#applications) and [Projects](#p
 
 - #### [Canonical] [snapcraft.io](https://github.com/canonical-websites/snapcraft.io)
 
+- #### [amfAR] [PEPFAR Monitoring, Evaluation, and Reporting Database](http://mer.amfar.org/Indicator/TX_NEW/Zambia)
+  > The Foundation for AIDS Research
 
 ## Applications
 - #### [just-dashboard](https://github.com/kantord/just-dashboard)
