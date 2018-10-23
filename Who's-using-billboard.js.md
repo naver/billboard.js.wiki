@@ -11,7 +11,7 @@ List of [Companies](#companies), [Applications](#applications) and [Projects](#p
 
 - #### [Canonical] [snapcraft.io](https://github.com/canonical-websites/snapcraft.io)
 
-- #### [amfAR] [PEPFAR Monitoring, Evaluation, and Reporting Database](http://mer.amfar.org/Indicator/TX_NEW/Zambia)
+- #### [amfAR] [PEPFAR Monitoring, Evaluation, and Reporting Database](http://mer.amfar.org/)
   > The Foundation for AIDS Research
 
 ## Applications
