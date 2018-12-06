@@ -14,6 +14,9 @@ List of [Companies](#companies), [Applications](#applications) and [Projects](#p
 - #### [amfAR] [PEPFAR Monitoring, Evaluation, and Reporting Database](http://mer.amfar.org/)
   > The Foundation for AIDS Research
 
+- #### [NAVER] [DataLab](https://datalab.naver.com/)
+  > Search statistics by keyword & interests
+
 ## Applications
 - #### [just-dashboard](https://github.com/kantord/just-dashboard)
   > Dashboards using YAML or JSON files
