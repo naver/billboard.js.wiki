@@ -6,7 +6,7 @@ These are rough future plans of new features and updates.
 ## New options/features
 Add new useful options to bring more functionalities.
 
-- Multiple Axis ([#98](https://github.com/naver/billboard.js/issues/98))
+- ~~Multiple Axis ([#98](https://github.com/naver/billboard.js/issues/98))~~
 
 ## Theming
 - Provide theme style using different CSS ([#241](https://github.com/naver/billboard.js/issues/241))
