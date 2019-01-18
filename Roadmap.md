@@ -25,6 +25,6 @@ Implement interface easily adopting 3rd party extension/plugin.
 - Make axis generation code lighter
 - Make lighter SVG nodes, generating only the necessaries  ([#36](https://github.com/naver/billboard.js/issues/36))
 
-## Modularization
-- Make each files(divided according its functions) to be an independent module
+## Modularization 
+- Make each files(divided according its functions) to be an independent module ([#191](https://github.com/naver/billboard.js/issues/191))
   - this can be used providing customized build (ex. if don't need use different types, can shrink the file size)
