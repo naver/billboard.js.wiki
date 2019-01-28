@@ -9,8 +9,11 @@ List of [Companies](#companies), [Applications](#applications) and [Projects](#p
 - #### [Liferay] [Liferay Portal](https://github.com/liferay/liferay-portal)
   > [Liferay MVC portlet bundle](https://dev.liferay.com/develop/reference/-/knowledge_base/7-0/billboard-js-npm-portlet)
 
+- #### [Canonical] [snapcraft.io](https://github.com/canonical-websites/snapcraft.io/blob/master/static/js/publisher/metrics/graphs/installs.js#L20)
+  > used in Snapcraft website. Snapcraft is a a universal app store for Linux
+
 - #### [Drupal] [Charts Module](https://www.drupal.org/project/charts)
-  > Drupal is open-source CMS (Added since Drupal 8 version)
+  > Drupal is an open-source CMS (Added since Drupal 8 version)
 
 - #### [amfAR] [PEPFAR Monitoring, Evaluation, and Reporting Database](http://mer.amfar.org/)
   > The Foundation for AIDS Research
