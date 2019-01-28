@@ -9,7 +9,8 @@ List of [Companies](#companies), [Applications](#applications) and [Projects](#p
 - #### [Liferay] [Liferay Portal](https://github.com/liferay/liferay-portal)
   > [Liferay MVC portlet bundle](https://dev.liferay.com/develop/reference/-/knowledge_base/7-0/billboard-js-npm-portlet)
 
-- #### [Canonical] [snapcraft.io](https://github.com/canonical-websites/snapcraft.io)
+- #### [Drupal] [Charts Module](https://www.drupal.org/project/charts)
+  > Drupal is open-source CMS (Added since Drupal 8 version)
 
 - #### [amfAR] [PEPFAR Monitoring, Evaluation, and Reporting Database](http://mer.amfar.org/)
   > The Foundation for AIDS Research
@@ -18,6 +19,7 @@ List of [Companies](#companies), [Applications](#applications) and [Projects](#p
   > Search statistics by keyword & interests
 
 ## Applications
+
 - #### [just-dashboard](https://github.com/kantord/just-dashboard)
   > Dashboards using YAML or JSON files
 
