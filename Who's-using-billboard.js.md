@@ -32,6 +32,9 @@ List of [Companies](#companies), [Applications](#applications) and [Projects](#p
 - #### [SEOmatic plugin for Craft CMS 3.x](https://github.com/nystudio107/craft-seomatic)
   > SEOmatic facilitates modern SEO best practices & implementation for Craft CMS 3. It is a turnkey SEO system that is comprehensive, powerful, and flexible. 
 
+- #### [Irene](https://github.com/appknox/irene)
+  > Irene is the front-end dashboards for Sherlock (Vulnerability Scanner) & Mycroft (API Server) that we wrote here at @appknox.
+
 ## Projects
 - #### [Trafic interrompu!](https://dreamrs.github.io/tweets-transports/)
   > A small analysis of the tweets of the accounts of the lines of transport (metro, RER, Transilien) of Île-de-France announcing disturbances or interruptions of the traffic.
