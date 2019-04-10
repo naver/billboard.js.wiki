@@ -26,6 +26,7 @@ These are list of third party applications built by the great community! :heart_
 ## Web Component
 
 - [**&lt;billboard-charts>**](https://github.com/bahrus/billboard-charts) - web component wrapper
+- [**&lt;cosmoz-charts>**](https://github.com/Neovici/cosmoz-charts) - Create beautiful charts using billboard.js
 
 ## Frameworks, Libraries or Components
 - [**clay-charts**](https://github.com/liferay/clay/tree/master/packages/clay-charts) - Metal.js wrapper for D3 and billboard.js
