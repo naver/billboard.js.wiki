@@ -24,6 +24,10 @@ List of [Companies](#companies), [Applications](#applications) and [Projects](#p
 - #### [MAPtm] [MAP Traffic Management](https://www.maptm.nl/)
   > Advancing People with Traffic Management
 
+- #### [jFrog] [jfrog-ui-essentials](https://github.com/jfrog/jfrog-ui-essentials/commit/119497bf1da0924b03ecda0167ae42098745608f)
+  > Common UI library for JFrog products
+
+
 ## Applications
 
 - #### [just-dashboard](https://github.com/kantord/just-dashboard)
