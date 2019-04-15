@@ -27,6 +27,9 @@ List of [Companies](#companies), [Applications](#applications) and [Projects](#p
 - #### [jFrog] [jfrog-ui-essentials](https://github.com/jfrog/jfrog-ui-essentials/commit/119497bf1da0924b03ecda0167ae42098745608f)
   > Common UI library for JFrog products
 
+- #### [FinTech Studios] https://fintechstudios.com/
+  > AI-based Intelligent Search and Analytics for Wall Street
+
 
 ## Applications
 
