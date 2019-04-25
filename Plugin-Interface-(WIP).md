@@ -26,7 +26,7 @@ chart.plugins;
 - `Rendering` phase, will be triggered as of `chart.internal.redraw()` is called.
   
 
-### c) Plugin Interface
+### c) Plugin class Interface
 - Every lifecycle hooks will be overridden if set.
 - At the `$beforeInit`, will be set `$$` instance variable having the current `chart.internal` reference, which you can access from the plugin.
 
@@ -68,9 +68,6 @@ class PluginA {
   }
   ```
 
-- The package name for plugin can be any, but to be distinguished is recommended put `billboardjs-plugin-` as prefix.
-  > billboardjs-plugin-$PLUGIN-NAME
-
 ### d) Plugin File structure
 
 #### Directory
@@ -89,3 +86,46 @@ class PluginA {
           billboardjs.plugin.stanford.js
           billboardjs.plugin.stanford.min.js
 ```
+
+## Writing a plugin
+
+There're 2 options on writing plugin:
+
+### 1) As being part of `billboard.js`
+- Must extend Plugins.js
+  ```js
+  import Plugin from "../Plugin";
+
+  export default class MyPlugin extends Plugin {
+      ...
+  }
+  ```
+- The source code location should be:
+  - ./src/plugin/$YOUR_PLUGIN_NAME
+  - The entry point file name should be `index.js`
+  
+  ex) The file structure for `myplugin` plugin
+  ```bash
+  ./src/plugin
+         ./myplugin
+             index.js
+  ```
+
+- build & dev-server
+  Running below command will facilitate on plugin development
+  ```bash
+  # start dev-server
+  $ npm run start:plugin
+
+  # build plugin
+  $ npm run build:plugin
+  ```
+
+  The plugin build will be output to `./dist/plugin/billboardjs-plugin-$PLUGIN-FOLDER-NAME`.
+
+### 2) As being an independent plugin
+
+Basically, there's no any restriction if you opt develop as an independent plugin.
+
+The package name for plugin can be any, but to be distinguished is recommended put `billboardjs-plugin-` as prefix.
+> billboardjs-plugin-$PLUGIN-NAME
