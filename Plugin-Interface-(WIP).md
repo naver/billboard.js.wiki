@@ -31,7 +31,8 @@ chart.plugins;
 - At the `$beforeInit`, will be set `$$` instance variable having the current `chart.internal` reference, which you can access from the plugin.
 
 ```js
-class PluginA {
+// ./src/plugin/Plugin.js
+class Plugin {
     constructor(options) {
         ...
     }
@@ -109,6 +110,40 @@ There're 2 options on writing plugin:
   ./src/plugin
          ./myplugin
              index.js
+  ```
+
+- An example outline of `index.js`
+  ```js
+  class MyPlugin extends Plugin {
+      constructor(options) {
+          // plugin's option if necessary
+          this.options = options;
+      }
+
+      // will be executed at 'beforeInit' lifecycle
+      // lifecycle hook is optional. Do not specify if isn't necessary
+      $beforeInit() {
+          // current chart instance.
+          // With this instance variable, you can access current chart instance's `chart.internal`
+          this.$$;  
+      }
+
+      // 'init' hook & is required
+      $init() {
+          // write initial code for the plugin
+      }
+
+      // 'redraw' hook & is required
+      $redraw() {
+          // will be triggered as time of "redraw"(resize, data toggle, etc.) happens
+      }
+
+      // 'willDestroy' hook (not mandatory, but highly recommended to implement)
+      // will be triggered when '.destroy()' is called
+      $willDestroy() {
+          // write code releasing the resources used in this plugin
+      }
+  }
   ```
 
 - build & dev-server
