@@ -123,9 +123,9 @@ There're 2 options on writing plugin:
       // will be executed at 'beforeInit' lifecycle
       // lifecycle hook is optional. Do not specify if isn't necessary
       $beforeInit() {
-          // current chart instance.
-          // With this instance variable, you can access current chart instance's `chart.internal`
-          this.$$;  
+          // the current chart instance variable 'this.$$' will be assigned by default
+          // as time of the initialization
+          this.$$;  // access current chart instance's `chart.internal`
       }
 
       // 'init' hook & is required
@@ -135,7 +135,8 @@ There're 2 options on writing plugin:
 
       // 'redraw' hook & is required
       $redraw() {
-          // will be triggered as time of "redraw"(resize, data toggle, etc.) happens
+          // will be triggered as time of
+          // "redraw"(resize, data toggle, etc.) happens
       }
 
       // 'willDestroy' hook (not mandatory, but highly recommended to implement)
