@@ -11,13 +11,13 @@ const chart = bb.generate({
     ]
 });
 
-// plugin property
+// Accesing plugin property
 // [PluginA Instance, PluginB Instance, ...]
-chart.plugin;
+chart.plugins;
 ```
 
 - Basically, `plugin`'s option should be completely isolated with the main chart option value.
-- The plugin instance will be reachable via `.plugin` property.
+- The plugin instance will be reachable via `.plugins` property.
 
 ### b) Lifecycle & Hooks
 ![image](https://user-images.githubusercontent.com/2178435/56702859-2141b400-6741-11e9-8f07-bfd1eab99583.png)
@@ -27,6 +27,8 @@ chart.plugin;
   
 
 ### c) Plugin Interface
+- Every lifecycle hooks will be overridden if set.
+- At the `$beforeInit`, will be set `$$` instance variable having the current `chart.internal` reference, which you can access from the plugin.
 
 ```js
 class PluginA {
@@ -35,6 +37,7 @@ class PluginA {
     }
 
     // chart.internal.beforeInit()
+    // - The current chart instance will be set as `$$` instance member at this hook
     $beforeInit: function(){}
     
     // chart.internal.init()
@@ -54,8 +57,17 @@ class PluginA {
 }
 ```
 
-- For all plugin are recommended(but not mandatory) to extend Plugin class.
-- If you want your plugin to be distributed with `billboard.js` official package, you must extend `Plugin` class.
+- #### Extending Plugin.js
+  For all plugins are recommended(but not mandatory) to extend Plugin class (src/plugin/Plugin.js).
+  > If you want your plugin to be distributed with `billboard.js` official package, you must extend `Plugin` class.
+  ```js
+  import Plugin from "../Plugin";
+
+  export default class Stanford extends Plugin {
+      ...
+  }
+  ```
+
 - The package name for plugin can be any, but to be distinguished is recommended put `billboardjs-plugin-` as prefix.
   > billboardjs-plugin-$PLUGIN-NAME
 
