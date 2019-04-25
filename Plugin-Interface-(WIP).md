@@ -112,8 +112,9 @@ There're 2 options on writing plugin:
   ```
 
 - build & dev-server
-  Running below command will facilitate on plugin development
   ```bash
+  # Running below command will facilitate on plugin development
+
   # start dev-server
   $ npm run start:plugin
 
