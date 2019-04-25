@@ -161,7 +161,7 @@ There're 2 options on writing plugin:
 
 ### 2) As being an independent plugin
 
-Basically, there's no any restriction if you opt develop as an independent plugin.
+Basically, there's no any restriction (except lifecycle hook) if you opt develop as an independent plugin.
 
 The package name for plugin can be any, but to be distinguished is recommended put `billboardjs-plugin-` as prefix.
 > billboardjs-plugin-$PLUGIN-NAME
