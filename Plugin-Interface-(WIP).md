@@ -77,15 +77,15 @@ class Plugin {
     Plugin.js  # Plugin interface class
     ./PluginA   # Plugin directory
         index.js  # Plugin entry point
-      ...
+        ...
 ```
 
 #### Build
 ```sh
 /dist
     ./plugin
-          billboardjs.plugin.stanford.js
-          billboardjs.plugin.stanford.min.js
+          billboardjs-plugin-stanford.js
+          billboardjs-plugin-stanford.min.js
 ```
 
 ## Writing a plugin
@@ -118,13 +118,17 @@ There're 2 options on writing plugin:
       constructor(options) {
           // plugin's option if necessary
           this.options = options;
+ 
+          // Do not write business logic here, write within one of
+          // lifecycle hook methods($beforeInit, $init, etc.).
+          // At this point, chart isn't instantiated yet.
       }
 
       // will be executed at 'beforeInit' lifecycle
       // lifecycle hook is optional. Do not specify if isn't necessary
       $beforeInit() {
-          // the current chart instance variable 'this.$$' will be assigned by default
-          // as time of the initialization
+          // the current chart instance variable 'this.$$'
+          // will be assigned by default as time of the initialization
           this.$$;  // access current chart instance's `chart.internal`
       }
 
