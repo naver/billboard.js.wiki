@@ -164,6 +164,11 @@ There're 2 options on writing plugin:
 
   The plugin build will be output to `./dist/plugin/billboardjs-plugin-$PLUGIN-FOLDER-NAME`.
 
+### Example
+
+As an example, take a look on `Stanford Diagram` plugin implementation from master.
+- [Stanford Diagram Plugin](../../tree/master/src/plugin)
+
 ### 2) As being an independent plugin
 
 Basically, there's no any restriction (except lifecycle hook) if you opt develop as an independent plugin.
