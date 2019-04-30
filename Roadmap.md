@@ -9,7 +9,7 @@ Add new useful options to bring more functionalities.
 - ~~Multiple Axis ([#98](https://github.com/naver/billboard.js/issues/98))~~
 
 ## Theming
-- Provide theme style using different CSS ([#241](https://github.com/naver/billboard.js/issues/241))
+- ~~Provide theme style using different CSS ([#241](https://github.com/naver/billboard.js/issues/241))~~
 
 ## New chart types
 - Zoomable Treemap ([#123](https://github.com/naver/billboard.js/issues/123))
@@ -19,11 +19,11 @@ Add new useful options to bring more functionalities.
 
 ## Support of extension/plugin system
 
-Implement interface easily adopting 3rd party extension/plugin.
+~~Implement interface easily adopting 3rd party extension/plugin ([#849](https://github.com/naver/billboard.js/issues/849))~~
 
 ## Optimization
-- Make axis generation code lighter
-- Make lighter SVG nodes, generating only the necessaries  ([#36](https://github.com/naver/billboard.js/issues/36))
+- ~~Make axis generation code lighter ([#671](https://github.com/naver/billboard.js/pull/671))~~
+- ~~Make lighter SVG nodes, generating only the necessaries  ([#36](https://github.com/naver/billboard.js/issues/36))~~
 
 ## Modularization 
 - Make each files(divided according its functions) to be an independent module ([#191](https://github.com/naver/billboard.js/issues/191))
