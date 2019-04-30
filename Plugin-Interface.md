@@ -117,8 +117,13 @@ There're 2 options on writing plugin:
   class MyPlugin extends Plugin {
       constructor(options) {
           // plugin's option if necessary
-          this.options = options;
+          // calling 'super', will assign options as instance member
+          super(options);
+          
+          // you can access options as instance member
+          this.options;
  
+          // NOTE:
           // Do not write business logic here, write within one of
           // lifecycle hook methods($beforeInit, $init, etc.).
           // At this point, chart isn't instantiated yet.
@@ -132,12 +137,12 @@ There're 2 options on writing plugin:
           this.$$;  // access current chart instance's `chart.internal`
       }
 
-      // 'init' hook & is required
+      // 'init' hook (required)
       $init() {
           // write initial code for the plugin
       }
 
-      // 'redraw' hook & is required
+      // 'redraw' hook (required)
       $redraw() {
           // will be triggered as time of
           // "redraw"(resize, data toggle, etc.) happens
@@ -163,6 +168,8 @@ There're 2 options on writing plugin:
   ```
 
   The plugin build will be output to `./dist/plugin/billboardjs-plugin-$PLUGIN-FOLDER-NAME`.
+  > Checkout the nightly build as an example of build:
+  > - https://github.com/naver/billboard.js/tree/nightly/dist/plugin
 
 ### Example
 
