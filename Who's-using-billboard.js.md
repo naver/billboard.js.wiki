@@ -45,6 +45,9 @@ List of [Companies](#companies), [Applications](#applications) and [Projects](#p
 - #### [Irene](https://github.com/appknox/irene)
   > Irene is the front-end dashboards for Sherlock (Vulnerability Scanner) & Mycroft (API Server) that we wrote here at @appknox.
 
+- #### [wrench-project](https://github.com/wrench-project/wrench/blob/f3f10f7a3a4779b18cf456609b98eac40647f623/tools/wrench/dashboard/index.html)
+  > Workflow Management System Simulation Workbench
+
 ## Projects
 - #### [Trafic interrompu!](https://dreamrs.github.io/tweets-transports/)
   > A small analysis of the tweets of the accounts of the lines of transport (metro, RER, Transilien) of Île-de-France announcing disturbances or interruptions of the traffic.
