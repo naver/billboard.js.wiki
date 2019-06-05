@@ -48,9 +48,11 @@ List of [Companies](#companies), [Applications](#applications) and [Projects](#p
 - #### [wrench-project](https://github.com/wrench-project/wrench/blob/f3f10f7a3a4779b18cf456609b98eac40647f623/tools/wrench/dashboard/index.html)
   > Workflow Management System Simulation Workbench
 
-- #### [NexClipper](https://github.com/NexClipper/NexClipper/blob/master/NexService/src/main/webapp/WEB-INF/views/dashboard/default.jsp)
+- #### [NexClipper](https://github.com/Freemd-it/Freemed-EMR)
   > NexClipper is a fast and simple Kubernetes Monitoring solution
 
+- #### [Freemed EMR](https://github.com/NexClipper/NexClipper/blob/master/NexService/src/main/webapp/WEB-INF/views/dashboard/default.jsp)
+  >  Electronic Medical Record(EMR) from Freemed, a non-profit private organization.
 
 ## Projects
 - #### [Trafic interrompu!](https://dreamrs.github.io/tweets-transports/)
