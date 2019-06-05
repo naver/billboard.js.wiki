@@ -48,6 +48,10 @@ List of [Companies](#companies), [Applications](#applications) and [Projects](#p
 - #### [wrench-project](https://github.com/wrench-project/wrench/blob/f3f10f7a3a4779b18cf456609b98eac40647f623/tools/wrench/dashboard/index.html)
   > Workflow Management System Simulation Workbench
 
+- #### [NexClipper](https://github.com/NexClipper/NexClipper/blob/master/NexService/src/main/webapp/WEB-INF/views/dashboard/default.jsp)
+  > NexClipper is a fast and simple Kubernetes Monitoring solution
+
+
 ## Projects
 - #### [Trafic interrompu!](https://dreamrs.github.io/tweets-transports/)
   > A small analysis of the tweets of the accounts of the lines of transport (metro, RER, Transilien) of Île-de-France announcing disturbances or interruptions of the traffic.
