@@ -1,5 +1,5 @@
 ### About billboard.js
-  - Why we decided to start billboard.js?
+  - [Why we decided to start billboard.js?](./Why-we-decided-to-start-billboard.js%3F)
   - [Comparison table](./Comparison-table)
   - [How to migrate from C3.js?](./How-to-migrate-from-C3.js%3F)
   - [Who's using billboard.js](./Who's-using-billboard.js)
