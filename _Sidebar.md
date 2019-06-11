@@ -8,4 +8,4 @@
 
 ### Technical 
   - [Plugin Interface](./Plugin-Interface)
-  - [Tooltip behaves on grouped option](./Third-party-applications)
+  - [Tooltip behaves on grouped option](./Tooltip-behaves-on-grouped-option)
