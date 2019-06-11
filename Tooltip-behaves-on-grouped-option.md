@@ -26,6 +26,7 @@ var chart = bb.generate({
 ### false
 - `all` chart types: display as not grouped.
   - But for the points where `line & bubble/scatter` stacks each other, there's no way on displaying all stacked data points.
+
     ![tooltip-grouped-false](https://user-images.githubusercontent.com/2178435/58686829-e32c5580-83ba-11e9-8f78-b262bbc0c445.gif)
 
   - Only shows the first-ish data from the node structure.
