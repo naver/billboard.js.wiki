@@ -30,8 +30,23 @@ List of [Companies](#companies), [Applications](#applications) and [Projects](#p
 - #### [FinTech Studios] https://fintechstudios.com/
   > AI-based Intelligent Search and Analytics for Wall Street
 
+- #### [accenture] https://www.accenture.com/
+  > A company that provides services in strategy, consulting, digital, technology and operations.
+
+
+- #### [Cool Farm Alliance] https://coolfarmtool.org/
+  > Our mission is to enable millions of growers globally to make more informed on-farm decisions that reduce their environmental impact.
+
+- #### [European Data Journalism Network] https://www.europeandatajournalism.eu/
+  > Network of independent media organisations and data newsrooms.
+
+- #### [VC-X Solutions] http://vcx.solutions/
+  > Telecommunications intelligence company specializing in Account Management (BPO). 
 
 ## Applications
+
+- #### [HOLVI](https://www.holvi.com/about/)
+  > Holvi is the world’s premier digital banking service for freelancers and entrepreneurs.
 
 - #### [just-dashboard](https://github.com/kantord/just-dashboard)
   > Dashboards using YAML or JSON files
