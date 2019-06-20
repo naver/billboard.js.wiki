@@ -7,5 +7,6 @@
   - [Roadmap](./Roadmap)
 
 ### Technical 
+  - [Release workflow](https://github.com/naver/billboard.js/wiki/Release-workflow)
   - [Plugin Interface](./Plugin-Interface)
   - [Tooltip behaves on grouped option](./Tooltip-behaves-on-grouped-option)
