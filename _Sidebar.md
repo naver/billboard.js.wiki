@@ -10,3 +10,4 @@
   - [Release workflow](https://github.com/naver/billboard.js/wiki/Release-workflow)
   - [Plugin Interface](./Plugin-Interface)
   - [Tooltip behaves on grouped option](./Tooltip-behaves-on-grouped-option)
+  - [How to implement realtime chart?](https://github.com/naver/billboard.js/wiki/How-to-implement-realtime-chart%3F)
