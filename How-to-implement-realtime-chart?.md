@@ -65,7 +65,8 @@ When page isn't visible, the rendering of new data is completely useless.
   ```
   [13:00:05, 13:10:00, 13:10:01]
             ^
-            This time gap, can't be interpreted at same scale
+            This time gap, can't be interpreted at same scale.
+            Hence, the scale interpreted at x Axis, will be shown as having huge intermediate gap.
 
   ```
  
