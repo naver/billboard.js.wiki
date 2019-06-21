@@ -50,7 +50,7 @@ When page isn't visible, the rendering of new data is completely useless.
                 // So to not being some collision here, give some spare time to make transition be done.
 		setTimeout(() => {
 			// start flow again here
-		}, 1000)
+		}, 1500)
 	} else {
 		// stop flow
 	}
