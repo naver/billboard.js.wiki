@@ -11,7 +11,7 @@ The basic approach on this example, is adding new data each seconds.
 ## via .flow() API
 `.flow()` is called reapeatedly after flow call is done.
 
-- demo: https://jsbin.com/xoyiqic/13/edit?html,js,output
+- demo: https://jsbin.com/xoyiqic/18/edit?html,js,output
 
 ![realtime-flow01](https://user-images.githubusercontent.com/2178435/59900005-c4f1cc80-9431-11e9-9fb5-08f11cde0e01.gif)
 ![realtime-flow02](https://user-images.githubusercontent.com/2178435/59900055-e783e580-9431-11e9-83a7-8394bec145c4.gif)
