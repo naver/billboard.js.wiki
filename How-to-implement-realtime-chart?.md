@@ -41,6 +41,22 @@ When page isn't visible, the rendering of new data is completely useless.
   This is the moment where, understanding of scales is needed.
   > `.flow()` is suspended during tab isn't visible.
 
+  ```js
+  document.addEventListener("visibilitychange", () => {
+	if (document.visibilityState === "visible") {
+                // wrapped setTimeout here, because when you leave current visible tab,
+                // there's possibility of remain transition.
+                // In this case, when tab is visible the remained transition will be done first.
+                // So to not being some collision here, give some spare time to make transition be done.
+		setTimeout(() => {
+			// start flow again here
+		}, 1000)
+	} else {
+		// stop flow
+	}
+  });
+  ```
+
   ```
   [13:00:05, 13:10:00, 13:10:01]
             ^
