@@ -73,6 +73,10 @@ List of [Companies](#companies), [Applications](#applications) and [Projects](#p
   >  Electronic Medical Record(EMR) from Freemed, a non-profit private organization.
 
 ## Projects
+
+- #### [meshery](https://layer5.io/meshery)
+  > Meshery is a a multi-service mesh performance benchmark and playground.
+
 - #### [Trafic interrompu!](https://dreamrs.github.io/tweets-transports/)
   > A small analysis of the tweets of the accounts of the lines of transport (metro, RER, Transilien) of Île-de-France announcing disturbances or interruptions of the traffic.
 
