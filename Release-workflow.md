@@ -3,30 +3,30 @@ Describe branches' role & workflows for releases by types.
 
 ## Branches
 
-- **master:** latest tag
+- **latest:** latest tag
 - **next:** next tag
-- **dev:** primary branch
-  > Will takeover previous master branch's role.<br>
-  > In order to have control over the timing of releases, added `dev` branch.
+- **master:** primary branch
+  > In order to have control over the timing of releases,<br>
+  > "release" will be triggered from the `latest` or `next` branches only.
   > - [Triggering a release](https://semantic-release.gitbook.io/semantic-release/#triggering-a-release)
 
 ## Workflow
 
-All devs will be done on `dev`.
-> `nightly` will merge changes from `dev` and build `nightly dist` every day.
+All devs will be done on `master`.
+> `nightly` will merge changes from `master` and build `nightly dist` every day.
 
-- #### RC release: `dev` &rarr; `next` 
+- #### RC release: `master` &rarr; `next` 
 
-	`dev` will be merged into `next` branch.<br>	
-	Every updates before the latest, should flows from `dev` to `next`.
+	`master` will be merged into `next` branch.<br>	
+	Every updates before the latest, should flows from `master` to `next`.
 
 	> Will publish @next by semantic-release
 
-- #### Patch release: `dev` &rarr; `master` 
+- #### Patch release: `master` &rarr; `latest` 
 	
-	`dev` will be merged into `master` branch.
+	`master` will be merged into `latest` branch.
 
-- #### latest(stable) release: `next` &rarr; `master`
+- #### latest(stable) release: `next` &rarr; `latest`
 
-	`next` will be merged into `master` branch.
+	`next` will be merged into `latest` branch.
 	> Will publish @latest by semantic-release
