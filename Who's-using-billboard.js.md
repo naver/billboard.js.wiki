@@ -60,6 +60,9 @@ List of [Companies](#companies), [Applications](#applications) and [Projects](#p
 - #### [Irene](https://github.com/appknox/irene)
   > Irene is the front-end dashboards for Sherlock (Vulnerability Scanner) & Mycroft (API Server) that we wrote here at @appknox.
 
+- #### [Slideas](https://www.slideas.app/)
+  > Slideas is a markdown presentation editor that generate Reveal.js presentation that can have billboard.js powered graphs.
+
 - #### [wrench-project](https://github.com/wrench-project/wrench/blob/f3f10f7a3a4779b18cf456609b98eac40647f623/tools/wrench/dashboard/index.html)
   > Workflow Management System Simulation Workbench
 
