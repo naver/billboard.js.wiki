@@ -39,13 +39,13 @@ List of [Companies](#companies), [Applications](#applications) and [Projects](#p
 - #### [European Data Journalism Network] https://www.europeandatajournalism.eu/
   > Network of independent media organisations and data newsrooms.
 
-- #### [inexio](https://inexio.net/)
+- #### [inexio] https://inexio.net/
   > Highspeed-Internet aus dem Saarland.
 
 - #### [VC-X Solutions] http://vcx.solutions/
   > Telecommunications intelligence company specializing in Account Management (BPO).
 
-- #### [Encial Group](http://www.encialgroup.com/)
+- #### [Encial Group] http://www.encialgroup.com/
   > An energey trading company focussed on bridging the markets between east and west.
 
 
