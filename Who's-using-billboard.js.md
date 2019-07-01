@@ -33,20 +33,32 @@ List of [Companies](#companies), [Applications](#applications) and [Projects](#p
 - #### [accenture] https://www.accenture.com/
   > A company that provides services in strategy, consulting, digital, technology and operations.
 
-
 - #### [Cool Farm Alliance] https://coolfarmtool.org/
   > Our mission is to enable millions of growers globally to make more informed on-farm decisions that reduce their environmental impact.
 
 - #### [European Data Journalism Network] https://www.europeandatajournalism.eu/
   > Network of independent media organisations and data newsrooms.
 
+- #### [inexio](https://inexio.net/)
+  > Highspeed-Internet aus dem Saarland.
+
 - #### [VC-X Solutions] http://vcx.solutions/
-  > Telecommunications intelligence company specializing in Account Management (BPO). 
+  > Telecommunications intelligence company specializing in Account Management (BPO).
+
+- #### [Encial Group](http://www.encialgroup.com/)
+  > An energey trading company focussed on bridging the markets between east and west.
+
 
 ## Applications
 
 - #### [HOLVI](https://www.holvi.com/about/)
   > Holvi is the world’s premier digital banking service for freelancers and entrepreneurs.
+
+- #### [Facilio](https://facilio.com/)
+  > Multi-site Facilities Management Software and Enterprise O&M Platform.
+
+- #### [MySurveyLab](https://www.mysurveylab.com/)
+  > Best survey tool. Questionnaires, tests and forms.
 
 - #### [just-dashboard](https://github.com/kantord/just-dashboard)
   > Dashboards using YAML or JSON files
@@ -70,7 +82,13 @@ List of [Companies](#companies), [Applications](#applications) and [Projects](#p
   > NexClipper is a fast and simple Kubernetes Monitoring solution
 
 - #### [Freemed EMR](https://github.com/NexClipper/NexClipper/blob/master/NexService/src/main/webapp/WEB-INF/views/dashboard/default.jsp)
-  >  Electronic Medical Record(EMR) from Freemed, a non-profit private organization.
+  > Electronic Medical Record(EMR) from Freemed, a non-profit private organization.
+
+- #### [Academi](https://www.academi.sa/)
+  > Online lectures service.
+
+- #### [Tanzen Med](https://tanzenmed.com/)
+  > We're giving our users the power to improve the restfulness of their sleep. 
 
 ## Projects
 
