@@ -48,6 +48,15 @@ List of [Companies](#companies), [Applications](#applications) and [Projects](#p
 - #### [Encial Group] http://www.encialgroup.com/
   > An energey trading company focussed on bridging the markets between east and west.
 
+- #### [Telstra] https://www.telstra.com.au/
+  > Telstra is Australia’s leading telecommunications and technology company, offering a full range of communications services and competing in all telecommunications markets.
+
+- #### [Prudential] https://www.prudential.com/
+  > Prudential Financial has helped individual and institutional customers grow and protect their wealth.
+
+- #### [Finnish Institute of Occupational Health] https://www.tyoelamatieto.fi/#/en/
+  > WORK-LIFE KNOWLEDGE SERVICE:<br>
+  > Poviding open knowledge on work-life phenomena and the interaction between work and well-being.
 
 ## Applications
 
