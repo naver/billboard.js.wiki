@@ -58,6 +58,9 @@ List of [Companies](#companies), [Applications](#applications) and [Projects](#p
   > WORK-LIFE KNOWLEDGE SERVICE:<br>
   > Poviding open knowledge on work-life phenomena and the interaction between work and well-being.
 
+- #### [Boston.gov] https://www.boston.gov/
+  > City of Boston
+
 ## Applications
 
 - #### [HOLVI](https://www.holvi.com/about/)
@@ -98,6 +101,9 @@ List of [Companies](#companies), [Applications](#applications) and [Projects](#p
 
 - #### [Tanzen Med](https://tanzenmed.com/)
   > We're giving our users the power to improve the restfulness of their sleep. 
+
+- #### [Fanplayr](https://fanplayr.com/)
+  > Behavioral Personalization For Websites & Ecommerce
 
 ## Projects
 
