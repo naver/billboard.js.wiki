@@ -176,7 +176,7 @@ chart.load({
 ![load-07-2](https://user-images.githubusercontent.com/2178435/60855766-fc3ce780-a23f-11e9-9a00-c68b532b2cf3.gif)
 
 ```js
-the last 2 data will be cut off to be fit with the 'x' length
+// the last 2 data will be cut off to be fit with the 'x' length
 chart.load({
 	columns: [
 		["b", 12, 9, 10, 20, 30]
