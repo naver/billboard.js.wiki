@@ -142,7 +142,7 @@ columns: [
 When load data length < original data length.
 
 ```js
-// the previous `x` will be replaced
+// previous 'x' will be scaled according the given data length
 chart.load({
 	columns: [
 		["a", 12, 9]
@@ -151,11 +151,22 @@ chart.load({
 ```
 ![load-07](https://user-images.githubusercontent.com/2178435/60855762-f6df9d00-a23f-11e9-8543-ea05f35c2a3f.gif)
 
+```js
+// will add dataset 'b' to be displayed, w/o changes
+chart.load({
+	columns: [
+		["b", 12, 9]
+	]
+});
+```
+![load-08](https://user-images.githubusercontent.com/2178435/60861233-a58dd880-a254-11e9-99cb-410d8f51ae0a.gif)
+
+
 #### Case 2
 When load data length > original data length.
 
 ```js
-// the previous `x` will be replaced
+// the last 2 data will be cut off to be fit with the 'x' length
 chart.load({
 	columns: [
 		["a", 12, 9, 31, 22, 20]
@@ -164,4 +175,12 @@ chart.load({
 ```
 ![load-07-2](https://user-images.githubusercontent.com/2178435/60855766-fc3ce780-a23f-11e9-9a00-c68b532b2cf3.gif)
 
-
+```js
+the last 2 data will be cut off to be fit with the 'x' length
+chart.load({
+	columns: [
+		["b", 12, 9, 10, 20, 30]
+	]
+});
+```
+![load-08-2](https://user-images.githubusercontent.com/2178435/60861239-ade61380-a254-11e9-9092-6fcfb44905f6.gif)
