@@ -32,13 +32,13 @@ When page isn't visible, the rendering of new data is completely useless.
   ```
   // if initializes with 3 data, the flows from right to left adding new data for each round.
   1st round: [13:00:01, 13:00:02, 13:00:03]
-                          <-- ...    |-- (1) flows from right to left
+                              <----- ├── (1) flows from right to left
 
   2nd round: [13:00:02, 13:00:03, 13:00:04]
-                           |-- (2)
+                    <----- ├── (2)
 
   3rd round: [13:00:03, 13:00:04, 13:00:05]
-                 |-- (3)
+                 ├── (3)
   ...
   ```
 
