@@ -13,7 +13,7 @@ Describe branches' role & workflows for releases by types.
 ## Workflow
 
 All devs will be done on `master`.
-> `nightly` will merge changes from `master` and build `nightly dist` every day.
+> `nightly` will merge changes from `master` and build `nightly dist` at the day when found changes on master.
 
 - #### RC release: `master` &rarr; `next` 
 
