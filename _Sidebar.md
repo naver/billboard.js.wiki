@@ -7,8 +7,9 @@
   - [Roadmap](./Roadmap)
 
 ### Technical 
-  - [Release workflow](https://github.com/naver/billboard.js/wiki/Release-workflow)
+  - [Architecture & Event](./Architecture-&-event)
   - [Plugin Interface](./Plugin-Interface)
+  - [Release workflow](./Release-workflow)
   - [Tooltip behaves on grouped option](./Tooltip-behaves-on-grouped-option)
-  - [How to implement realtime chart?](https://github.com/naver/billboard.js/wiki/How-to-implement-realtime-chart%3F)
-  - [How behaves for dynamic loading?](https://github.com/naver/billboard.js/wiki/How-behaves-for-dynamic-loading%3F)
+  - [How to implement realtime chart?](./How-to-implement-realtime-chart%3F)
+  - [How behaves for dynamic loading?](./How-behaves-for-dynamic-loading%3F)
