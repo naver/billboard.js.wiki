@@ -1,4 +1,4 @@
-## Architecture
+## Architecture Diagram
 
 ![event-flow](https://user-images.githubusercontent.com/2178435/61853456-e9d8d400-aef6-11e9-9ccc-41b1d23e270a.jpg)
 
