@@ -10,6 +10,6 @@
   - [Architecture & Event](./Architecture-&-event)
   - [Plugin Interface](./Plugin-Interface)
   - [Release workflow](./Release-workflow)
-  - [Tooltip behaves on grouped option](./Tooltip-behaves-on-grouped-option)
+  - [How tooltip behaves on grouped option?](./How-tooltip-behaves-on-grouped-option%3F)
   - [How to implement realtime chart?](./How-to-implement-realtime-chart%3F)
   - [How behaves for dynamic loading?](./How-behaves-for-dynamic-loading%3F)
