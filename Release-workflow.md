@@ -26,7 +26,8 @@ All devs will be done on `master`.
 	
 	`master` will be merged into `latest` branch.
 
-- #### latest(stable) release: `next` &rarr; `latest`
-
-	`next` will be merged into `latest` branch.
-	> Will publish @latest by semantic-release
+- #### latest(stable) release: `master` &rarr; `latest`
+  - If all issue resolved or no issue found from the `next` release, will proceed the `latest` release.
+    > The period between 'next' to 'latest', not precisely defined, but roughly in a period of 1w ~ 3weeks.
+  - `master` will be merged into `latest` branch.
+    > Will publish @latest by semantic-release
