@@ -31,3 +31,13 @@ All devs will be done on `master`.
     > The period between 'next' to 'latest', not precisely defined, but roughly in a period of 1w ~ 3weeks.
   - `master` will be merged into `latest` branch.
     > Will publish @latest by semantic-release
+
+## Schedule
+
+### Minor
+The intended schedule for official release is every 3 months.
+> The period is not an exact & definitive.
+
+### Patch
+Whenever and according the importance, the patch will be released when is necessary.
+
