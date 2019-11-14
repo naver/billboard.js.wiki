@@ -35,8 +35,8 @@ All devs will be done on `master`.
 ## Schedule
 
 ### Minor
-The intended schedule for official release is every 3 months.
-> The period is not an exact & definitive.
+The intended schedule for official release is on every 3 months.
+> Note: The period is not an exact & definitive.
 
 ### Patch
 Whenever and according the importance, the patch will be released when is necessary.
