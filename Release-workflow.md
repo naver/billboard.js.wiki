@@ -35,7 +35,7 @@ All devs will be done on `master`.
 ## Schedule
 
 ### Minor
-The tentative release schedule for official release is on every 3 months.
+The tentative release schedule release is on every 3 months.
 > Note: The period is not an exact & definitive.
 
 | Dec/2019 | Mar/2020 | Jun/2020 | Sep/2020 | Dec/2020 |
