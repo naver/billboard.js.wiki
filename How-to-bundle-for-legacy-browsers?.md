@@ -16,17 +16,20 @@ When your bundler(ex. webpack) configuration set is excluding `node_modules`, up
 ```js
 // webpack.config.js
 module: {
-	rules: [
-		{
-			test: /(\.js)$/,
-			exclude: {
-				test: /node_modules/,
-				not: [/(d3\-.*)$/]
-			},
-			use: {
-				loader: "babel-loader"
-			},
-		},
+    rules: [
+        {
+            test: /(\.js)$/,
+            exclude: {
+                test: /node_modules/,
+                not: [/(d3\-.*)$/]
+            },
+            use: {
+                loader: "babel-loader"
+            },
+        },
+        ...
+    ],
+}
 ```
 
 ### Pros
