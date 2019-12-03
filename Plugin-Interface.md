@@ -174,7 +174,8 @@ There're 2 options on writing plugin:
 ### Example
 
 As an example, take a look on `Stanford Diagram` plugin implementation from master.
-- [Stanford Diagram Plugin](../../tree/master/src/plugin)
+- [Stanford Diagram Plugin](https://github.com/naver/billboard.js/tree/master/src/plugin/stanford) ([Demo](https://naver.github.io/billboard.js/demo/#Plugins.StanfordDiagram))
+- [Text Overlap Plugin](https://github.com/naver/billboard.js/tree/master/src/plugin/textoverlap) ([Demo](https://naver.github.io/billboard.js/demo/#Plugins.TextOverlap))
 
 ### 2) As being an independent plugin
 
