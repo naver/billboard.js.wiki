@@ -9,7 +9,7 @@ So, there're two possible solutions on this.
 
 ## 1) Make 'd3-*' modules to be transpiled
 
-When your bundler(ex. webpack) configuration set is excluding `node_modules`, update to target `d3-` modules giving below configuration.
+When your bundler(ex. webpack) configuration set is excluding `node_modules`, update to include `d3-` modules giving below configuration.
 
 - https://webpack.js.org/configuration/module/#condition
 
