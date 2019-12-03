@@ -173,7 +173,7 @@ There're 2 options on writing plugin:
 
 ### Example
 
-As an example, take a look on `Stanford Diagram` plugin implementation from master.
+As an example, take a look on below plugins implementation from master.
 - [Stanford Diagram Plugin](https://github.com/naver/billboard.js/tree/master/src/plugin/stanford) ([Demo](https://naver.github.io/billboard.js/demo/#Plugins.StanfordDiagram))
 - [Text Overlap Plugin](https://github.com/naver/billboard.js/tree/master/src/plugin/textoverlap) ([Demo](https://naver.github.io/billboard.js/demo/#Plugins.TextOverlap))
 
