@@ -1,4 +1,4 @@
-Since the `1.11.0` releae, the `d3` dependency is updated to be as separated used d3 modules only. (Ref. [#1054](https://github.com/naver/billboard.js/issues/1054))
+Since the `1.11.0` release, the `d3` dependency is updated to be as separated used d3 modules only. (Ref. [#1054](https://github.com/naver/billboard.js/issues/1054))
 
 From this change, when import billboard.js, the dependent d3 modules will be concatenated & bundled in your build from the `node_modules`.
 
