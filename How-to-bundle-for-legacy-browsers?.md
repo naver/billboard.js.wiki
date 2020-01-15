@@ -2,7 +2,7 @@ Since the `1.11.0` release, the `d3` dependency is updated to be as separated us
 
 From this change, when import billboard.js, the dependent d3 modules will be concatenated & bundled in your build from the `node_modules`.
 
-If use `webpack` as bundler, generally `node_modules` is pointed to be excluded from the loader boundary, where this issue comes. This issue will not have effect if you include as `<script>` tag. Only is happening when import as ESM and is targeting for old IEs.
+If use `webpack` as bundler, generally `node_modules` is pointed to be excluded from the loader boundary, where this issue comes. This issue will not have effect if you include directly via `<script>` tag. Only is happening when import as ESM and is targeting for old IEs.
 > Ref. [Billboard.js 1.11.0 doesn't support IE 11](https://github.com/naver/billboard.js/issues/1145)
 
 So, there're two possible solutions on this.
