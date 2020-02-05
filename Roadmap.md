@@ -3,6 +3,10 @@ These are rough future plans of new features and updates.
 > If anyone has some opinions to tell us, please feel free to do that opening an issue :)<br>
 > We're always welcoming that!
 
+## v2
+The next major release dev is on going. Checkout the detailed updates from the v2 branch.
+- https://github.com/naver/billboard.js/tree/v2
+
 ## New options/features
 Add new useful options to bring more functionalities.
 
@@ -15,6 +19,7 @@ Add new useful options to bring more functionalities.
 - Zoomable Treemap ([#123](https://github.com/naver/billboard.js/issues/123))
 - Candlestick ([#76](https://github.com/naver/billboard.js/issues/76))
 - Polar
+- Sparkline
 - more? ...
 
 ## Support of extension/plugin system
