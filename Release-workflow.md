@@ -40,7 +40,7 @@ The tentative release schedule release is on every 3 months.
 
 | Nov/2019 | Mar/2020 | Jun/2020 | Sep/2020 | Dec/2020 |
 | --- | --- | --- | --- | --- |
-| 1.11.0 |  |  |  |  |
+| 1.11.0 | 1.12.0 |  |  |  |
 
 ### Patch
 Whenever and according the importance, the patch will be released when is necessary.
