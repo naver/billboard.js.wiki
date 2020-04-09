@@ -1,5 +1,8 @@
 Since the `1.11.0` release, the `d3` dependency is updated to be as separated used d3 modules only. (Ref. [#1054](https://github.com/naver/billboard.js/issues/1054))
 
+> **NOTE:**<br>
+> To improve for those can't apply solutions described in this document, downgraded the dependency module `d3-scale` to `v2.x` since [`v1.12.3`](https://github.com/naver/billboard.js/releases/tag/1.12.3), where this issue comes. (Ref. [d3-scale v3 release note](https://github.com/d3/d3-scale/releases/tag/v3.0.0))
+
 From this change, when import billboard.js, the dependent d3 modules will be concatenated & bundled in your build from the `node_modules`.
 
 If use `webpack` as bundler, generally `node_modules` is pointed to be excluded from the loader boundary, where this issue comes. This issue will not have effect if you include directly via `<script>` tag. Only is happening when import as ESM and is targeting for old IEs.
