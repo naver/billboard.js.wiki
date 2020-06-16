@@ -123,3 +123,9 @@ bb.generate({
   }
 });
 ```
+
+If wants to use same as before, you can load UMD build as follows. But, in this case will not get the benefits of tree-shakes of unused modules.
+```js
+// v2 - import UMD build
+import bb, {line} from "billboard.js/dist/billboard.js";
+```
