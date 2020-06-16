@@ -93,7 +93,7 @@ bb.generate({
 
 ## 3) Specify `data.type/data.types` for ESM import
 
-If `data.type` option not specified, `v1` treat as "line" type by default.
+If `data.type` option not specified, previously `v1` treated as "line" type by default.
 
 ```js
 // v1
@@ -102,13 +102,14 @@ import bb from "billboard.js";
 bb.generate({
   ...,
   data: {
-    /// There's no need to explicitly specify 'data.type' option for 'line'
+    // There's no need to explicitly specify 'data.type' option for 'line'
     // type: "line",
   }
 });
 ```
 
 As of the changes in chart types modules(named exports), need specify explicitly `data.type/data.types` option value.
+(for UMD build, no need to. Only for importing as ESM)
 
 ```js
 // v2
