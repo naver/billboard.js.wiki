@@ -186,8 +186,16 @@ bb.generate({
 });
 ```
 
-If wants to use same as before, you can load UMD build as follows. But, in this case will not get the benefits of tree-shakes of unused modules.
+If wants to use same as v1.x, import UMD build as follow.
+> NOTE: In this case will not get the beneficials of tree-shakes of unused code.
 ```js
 // v2 - import UMD build
-import bb, {line} from "billboard.js/dist/billboard.js";
+import bb from "billboard.js/dist/billboard.js";
+
+bb.generate({
+  data: {
+    ...
+    type: "bar"
+  }
+});
 ```
