@@ -27,8 +27,39 @@ tooltip: {
     }
 }
 ```
+## 2) Update the interface changes
 
-## 2) Update your ESM imports
+### zoom.enabled.type
+
+To simply and align with other interaction options format, moved the type field from being member of 'enabled' to member of 'zoom'.
+
+```js
+// v1.x
+zoom: {
+  enabled: {
+    type: "drag"
+  }
+}
+
+// v2
+  zoom: {
+  enabled: true,
+  type: "drag" // if omit, 'wheel' will set by default
+}
+
+// There's no need to update if 'wheel' zoom type is used
+// v1.x
+zoom: {
+  enabled: true
+}
+
+// v2
+zoom: {
+  enabled: true
+}
+```
+
+## 3) Update your ESM imports
 
 ```js
 // v1
@@ -39,25 +70,35 @@ bb.generate({
   data: {
     type: "line",
     
-    // or spcifying type for each data
+    // or specifying type for each data
     types: {
       data1: "bar",
       data1: "area-spline"
     }
+    selection: {
+        enabled: true
+    }
+  },
+  subchart: {
+      show: true
+  },
+  zoom: {
+      enabled: true
   }
 });
 ```
 
-`v2`, every chart types modules will named exported and just import only used chart types modules.
-This will make beneficial tree-shake unused codes making smaller the bundle size.
+`v2`, every chart types modules and interaction(data.selection, subchart and zoom) modules, will be exported as `Named Exports`.<br>
+From this approach, will make beneficial tree-shake unused codes to get much smaller build size.
 
 > Ref: [v2 CHANGELOG > Example of size reduction by types
 ](https://github.com/naver/billboard.js/blob/v2/CHANGELOG-v2.md#example-of-size-reduction-by-types)
 
 
 ```js
-// v2 - import used chart types only
+// v2 
 import bb, {
+  // import used chart types only
   area,
   areaLineRange,
   areaSpline,
@@ -72,7 +113,12 @@ import bb, {
   radar,
   scatter,
   spline,
-  step
+  step,
+
+  // import used interaction modules only
+  selection,
+  subchart,
+  zoom
 }
 
 bb.generate({
@@ -82,16 +128,32 @@ bb.generate({
     // line() will return "line" string.
     type: line(),
     
-    // or spcifying type for each data
+    // or specifying type for each data
     types: {
       data1: bar(),
       data1: areaSpline()
+    },
+
+    // if used "data.selection"
+    selection: {
+      enabled: selection() // selection() will return 'true'
     }
+  },
+
+  // if used "subchart"
+  subchart: {
+    show: subchart()  // subchart() will return 'true'
+  },
+
+  // if used "zoom"
+  zoom: {
+    enabled: zoom() // zoom() will return 'true',
+    type: "drag" (or 'wheel')
   }
 });
 ```
 
-## 3) Specify `data.type/data.types` for ESM import
+## 4) Specify `data.type/data.types` for ESM import
 
 If `data.type` option not specified, previously `v1` treated as "line" type by default.
 
