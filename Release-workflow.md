@@ -34,13 +34,13 @@ All devs will be done on `master`.
 
 ## Schedule
 
-### Minor
-The tentative release schedule release is on every 3 months.
+### Regular release
+The tentative release schedule is on every 3 months.
 > Note: The period is not an exact & definitive.
 
 | Nov/2019 | Mar/2020 | Jul/2020 | Sep/2020 | Dec/2020 |
 | --- | --- | --- | --- | --- |
-| 1.11.0 | 1.12.0 | 2.0 | 2.1 | 2.2 |
+| 1.11.0 | 1.12.0 | `2.0` | 2.1 | 2.2 |
 
 ### Patch
 Whenever and according the importance, the patch will be released when is necessary.
