@@ -63,6 +63,11 @@ List of [Companies](#companies), [Applications](#applications) and [Projects](#p
 
 ## Applications
 
+- #### [Ludus](https://ludus.one/)
+  > Ludus is an advanced presentation tool for creative professionals. It's like Sketch and Keynote had a baby in the cloud.<br>
+  > Finally, yes, we integrated billboard.js to let you quickly build charts based on the Markdown and CSV formats - [Hey! It’s been a long time, buddy!
+](https://blog.ludus.one/hey-its-been-a-long-time-buddy-bd70a34c7881)
+
 - #### [HOLVI](https://www.holvi.com/about/)
   > Holvi is the world’s premier digital banking service for freelancers and entrepreneurs.
 
