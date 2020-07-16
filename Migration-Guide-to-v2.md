@@ -1,6 +1,6 @@
 There're 2 main changes to migrate `v2`.
 
-> **NOTE:** If you haven't read v2 CHANGELOG, checkout the detailed changes before continuing with this document.
+> **NOTE:** If you haven't read [v2 CHANGELOG](./CHANGELOG-v2), checkout the detailed changes before continuing with this document.
 
 ## 1) Update your callbacks options context
 
@@ -8,7 +8,7 @@ There're 2 main changes to migrate `v2`.
 - Those callback options where passing a `context` param, was removed.
 
 > Ref: [v2 CHANGELOG > Callbacks context
-](https://github.com/naver/billboard.js/blob/v2/CHANGELOG-v2.md#callbacks-context)
+](./CHANGELOG-v2#callbacks-context)
 
 ```js
 tooltip: {
@@ -94,7 +94,7 @@ bb.generate({
 From this approach, will make beneficial tree-shake unused codes to get much smaller build size.
 
 > Ref: [v2 CHANGELOG > Example of size reduction by types
-](https://github.com/naver/billboard.js/blob/v2/CHANGELOG-v2.md#example-of-size-reduction-by-types)
+](./CHANGELOG-v2#example-of-size-reduction-by-types)
 
 
 ```js
