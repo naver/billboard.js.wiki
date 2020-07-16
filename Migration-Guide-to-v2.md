@@ -61,7 +61,7 @@ zoom: {
 
 ## 3) Update your ESM imports
 
-- NOTE: Only for ESM import usage. If you're using UMD build(via `<script>` tag or else), you can ignore this part.
+- NOTE: Only for ESM import usage. If you're using UMD build(via `<script>` tag or else), you can ignore this section.
 
 ```js
 // v1
