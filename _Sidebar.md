@@ -16,4 +16,5 @@
   - [How to bundle for legacy browsers?](./How-to-bundle-for-legacy-browsers%3F)
 
 ### v2
+  - [CHANGELOG v2](./CHANGELOG-v2)
   - [Migration Guide to v2](./Migration-Guide-to-v2)
