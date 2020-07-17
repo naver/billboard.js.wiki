@@ -393,7 +393,7 @@ step | 165kb `(-20.67%)` | 51kb | 167kb `(-20.47%)` | 52kb
 
 # Reduced node generation
 
-`v2` minimize generating redundant nodes, generating necessary nodes by its types.
+`v2` minimize generating redundant nodes, generating necessary nodes only by its types used.
 Following is the test example measuring generated DOM length by chart types.
 
 The result show a size reduction of DOM lengths, in a range of `4 ~ 53%`.
