@@ -214,7 +214,7 @@ point: {
   }
 
   // v2
-    zoom: {
+  zoom: {
     enabled: true,
     type: "drag" // if omit, 'wheel' will set by default
   }
