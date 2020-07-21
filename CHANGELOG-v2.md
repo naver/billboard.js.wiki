@@ -16,11 +16,11 @@ Reorganized `selection` and `state` variables. (Note: Even is accessible, do not
 ```js
 const chart = bb.generate({});
 
-chart.internal.width;
-// --> chart.internal.state.width
+chart.internal.width; // v1
+chart.internal.state.width // v2
 
-chart.internal.selectChart;
-// --> chart.internal.$el.chart
+chart.internal.selectChart; // v1
+chart.internal.$el.chart // v2
 ```
 
 ## Do not extend APIs as own member
