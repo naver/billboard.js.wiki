@@ -1,4 +1,5 @@
-There're 2 main changes to migrate `v2`.
+The migration process isn't hard work.<br>
+The changes are minimal, but need to know what are the changes. Let's get started!
 
 > **NOTE:** If you haven't read [v2 CHANGELOG](./CHANGELOG-v2), checkout the detailed changes before continuing with this document.
 
