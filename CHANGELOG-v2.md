@@ -24,7 +24,7 @@ chart.internal.$el.chart // v2
 ```
 
 ## Do not extend APIs as own member
-When chart is instantiated, APIs were assigned as own member to the instance. The reason mainly comes to handle namespaced APIs, like `.data.shown()`.
+When chart is instantiated, APIs were assigned as own member of the instance. The reason mainly comes to handle namespaced APIs, like `.data.shown()`.
 
 ```js
 const chart = bb.generate({});
