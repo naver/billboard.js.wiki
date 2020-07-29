@@ -4,8 +4,10 @@ These are rough future plans of new features and updates.
 > We're always welcoming that!
 
 ## v2
-The next major release dev is on going. Checkout the detailed updates from the v2 branch.
-- https://github.com/naver/billboard.js/tree/v2
+~~The next major release dev is on going. Checkout the detailed updates from the v2 branch.~~
+
+v2 released: 
+- https://github.com/naver/billboard.js/releases/tag/2.0.0
 
 ## New options/features
 Add new useful options to bring more functionalities.
@@ -31,5 +33,5 @@ Add new useful options to bring more functionalities.
 - ~~Make lighter SVG nodes, generating only the necessaries  ([#36](https://github.com/naver/billboard.js/issues/36))~~
 
 ## Modularization 
-- Make each files(divided according its functions) to be an independent module ([#191](https://github.com/naver/billboard.js/issues/191))
-  - this can be used providing customized build (ex. if don't need use different types, can shrink the file size)
+- ~~Make each files(divided according its functions) to be an independent module ([#191](https://github.com/naver/billboard.js/issues/191))~~
+  - ~~this can be used providing customized build (ex. if don't need use different types, can shrink the file size)~~
