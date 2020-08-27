@@ -4,6 +4,7 @@
   - [How to migrate from C3.js?](./How-to-migrate-from-C3.js%3F)
   - [Who's using billboard.js](./Who's-using-billboard.js)
   - [Third party applications](./Third-party-applications)
+  - [Themes](./Themes)
   - [Roadmap](./Roadmap)
 
 ### Technical 
