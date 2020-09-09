@@ -203,7 +203,7 @@ point: {
 ## Interface changes
 
 - `zoom.enabled.type`<br>
-  To simply and align with other interaction options format, moved the `type` field from being member of 'enabled' to member of 'zoom'.
+  To simplify and align with other interaction options format, moved the `type` field from being member of 'enabled' to member of 'zoom'.
 
   ```js
   // v1.x
