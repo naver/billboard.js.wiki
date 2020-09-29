@@ -460,7 +460,7 @@ step | 24,452 | 20,650 | `-15.54%`
 # Benchmark
 
 Try small benchmark by yourself by executing a test to load random data and resize.
-- https://output.jsbin.com/pecafih
+- https://naver.github.io/billboard.js/demo/benchmark/
 
 > The runtime performance can be measured via chrome's devtool [Performance Monitor](https://developers.google.com/web/updates/2017/11/devtools-release-notes#perf-monitor).
 
