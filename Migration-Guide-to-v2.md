@@ -97,6 +97,8 @@ From this approach, will make beneficial tree-shake unused codes to get much sma
 > Ref: [v2 CHANGELOG > Example of size reduction by types
 ](./CHANGELOG-v2#example-of-size-reduction-by-types)
 
+> **NOTE:** v1 could be omitting 'data.type' setting for 'line'(the default value), but in v2 you **MUST** specify 'data.type' option value.
+
 
 ```js
 // v2 
