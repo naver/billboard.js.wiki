@@ -32,16 +32,20 @@ All devs will be done on `master`.
   - `master` will be merged into `latest` branch.
     > Will publish @latest by semantic-release
 
-## Schedule
+## Release Schedule
 
 ### Regular release
 The tentative release schedule is on every 3 months.
-> Note: The period is not an exact & definitive.
+> Note: The estimated date & version are subject to change.
 
-| Nov/2019 | Mar/2020 | Jul/2020 | Sep/2020 | Dec/2020 |
-| --- | --- | --- | --- | --- |
-| 1.11.0 | 1.12.0 | `2.0` | 2.1 | 2.2 |
+Estimated Date | Planned Version | Main Goal
+:---: | :---: | :---:
+Dec/2021 | 3.3 |
+Sep/2021 | 3.2 |
+Jun/2021 | 3.1 |
+Mar/2021 | 3.0 | D3.js v6 Support
+Jan/2021 | 2.2 |
+
 
 ### Patch
 Whenever and according the importance, the patch will be released when is necessary.
-
