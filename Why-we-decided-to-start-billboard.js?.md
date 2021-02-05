@@ -25,7 +25,7 @@ We worked very hard to solve the issues below for the first release.
 - ~~Mobile-friendly environment~~
 - ~~Transition to ES6~~
 - ~~Update build tools using [webpack](https://webpack.js.org/)~~
-- Optimization of SVG node elements on generating chart
+- ~~Optimization of SVG node elements on generating chart~~
 - ~~Documentation of the source code with [jsdoc](http://usejsdoc.org/)~~
 
 This is just the beginning, and we know it isn't perfect.<br>
