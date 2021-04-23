@@ -11,6 +11,7 @@ $ npm i puppeteer --save-dev
 
 ## 2. Create screenshot module file
 ```js
+// screen.mjs
 import puppeteer from "puppeteer";
 
 /**
