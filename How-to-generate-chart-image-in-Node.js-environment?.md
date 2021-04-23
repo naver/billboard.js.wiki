@@ -61,6 +61,10 @@ await screenshot({
             data2: "area-spline"
         }
     },
+
+    // IMPORTANT:
+    // Specify 'transition.duration=0' to avoid partial rendering
+    // caused by the transition(animation).
     transition: {
         duration: 0
     }
