@@ -33,6 +33,7 @@ export default async function screenshot(options = {}, path = "chart.png") {
 
     const content = await page.$(".bb");
 
+    // https://pptr.dev/#?product=Puppeteer&show=api-pagescreenshotoptions
     await content.screenshot({
          path,
         omitBackground: true
