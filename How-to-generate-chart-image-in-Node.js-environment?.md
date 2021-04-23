@@ -23,7 +23,7 @@ export default async function screenshot(options = {}, path = "chart.png") {
     const browser = await puppeteer.launch();
     const page = await browser.newPage();
 
-    // load billboard.js assets fro CDN
+    // load billboard.js assets from CDN
     await page.addStyleTag({ url: "https://cdn.jsdelivr.net/npm/billboard.js/dist/theme/datalab.min.css" }); 
     await page.addScriptTag({ url: "https://cdn.jsdelivr.net/npm/billboard.js/dist/billboard.pkgd.min.js" }); 
     
