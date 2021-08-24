@@ -21,7 +21,7 @@ Add new useful options to bring more functionalities.
 - Zoomable Treemap ([#123](https://github.com/naver/billboard.js/issues/123))
 - ~~Candlestick ([#76](https://github.com/naver/billboard.js/issues/76))~~
 - Polar
-- Sparkline
+- Sparkline ([#2285](https://github.com/naver/billboard.js/issues/2285))
 - more? ...
 
 ## Support of extension/plugin system
