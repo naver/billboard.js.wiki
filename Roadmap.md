@@ -3,11 +3,13 @@ These are rough future plans of new features and updates.
 > If anyone has some opinions to tell us, please feel free to do that opening an issue :)<br>
 > We're always welcoming that!
 
-## v2
-~~The next major release dev is on going. Checkout the detailed updates from the v2 branch.~~
+## Framework supports
 
-v2 released: 
-- https://github.com/naver/billboard.js/releases/tag/2.0.0
+Provide a simple component wrapper to be used on popular frameworks.
+- React
+- Vue.js
+- Svelte
+- ...
 
 ## New options/features
 Add new useful options to bring more functionalities.
@@ -35,3 +37,4 @@ Add new useful options to bring more functionalities.
 ## Modularization 
 - ~~Make each files(divided according its functions) to be an independent module ([#191](https://github.com/naver/billboard.js/issues/191))~~
   - ~~this can be used providing customized build (ex. if don't need use different types, can shrink the file size)~~
+
