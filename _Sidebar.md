@@ -13,6 +13,7 @@
   - [Release workflow](./Release-workflow)
   - [How behaves for dynamic loading?](./How-behaves-for-dynamic-loading%3F)
   - [How tooltip behaves on grouped option?](./How-tooltip-behaves-on-grouped-option%3F)
+  - [How to load as ESM directly from the browser?](./How-to-load-as-ESM-directly-from-the-browser%3F)
   - [How to implement realtime chart?](./How-to-implement-realtime-chart%3F)
   - [How to bundle for legacy browsers?](./How-to-bundle-for-legacy-browsers%3F)
   - [How to generate chart image in Node.js environment?](https://github.com/naver/billboard.js/wiki/How-to-generate-chart-image-in-Node.js-environment%3F)
