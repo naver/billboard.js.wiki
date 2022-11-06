@@ -6,7 +6,7 @@ These are rough future plans of new features and updates.
 ## Framework supports
 
 Provide a simple component wrapper to be used on popular frameworks.
-- React
+- ~~React ([#2838](https://github.com/naver/billboard.js/issues/2838))~~
 - Vue.js
 - Svelte
 - ...
