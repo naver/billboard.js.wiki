@@ -20,7 +20,7 @@ Add new useful options to bring more functionalities.
 - ~~Provide theme style using different CSS ([#241](https://github.com/naver/billboard.js/issues/241))~~
 
 ## New chart types
-- Zoomable Treemap ([#123](https://github.com/naver/billboard.js/issues/123))
+- ~~Treemap~~ ([#123](https://github.com/naver/billboard.js/issues/123))
 - ~~Candlestick ([#76](https://github.com/naver/billboard.js/issues/76))~~
 - ~~Polar ([#2594](https://github.com/naver/billboard.js/pull/2594))~~
 - ~~Sparkline ([#2285](https://github.com/naver/billboard.js/issues/2285))~~
