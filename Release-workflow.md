@@ -40,7 +40,7 @@ The tentative release schedule is on every 3 months.
 
 Estimated Date | Planned Version | Main Goal
 :---: | :---: | :---:
-Dec/2022 | 3.7 |
+Dec/2022 | 3.7 | Treemap type support
 Sep/2022 | 3.6 | React wrapper
 Jun/2022 | 3.5 | perf enhancements
 Mar/2022 | 3.4 | polar type support
