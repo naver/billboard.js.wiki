@@ -25,6 +25,7 @@ In this case, [import maps](https://caniuse.com/import-maps) can be used.
         "d3-transition": "https://cdn.skypack.dev/d3-transition",
         "d3-axis": "https://cdn.skypack.dev/d3-axis",
         "d3-ease": "https://cdn.skypack.dev/d3-ease",
+        "d3-hierarchy": "https://cdn.skypack.dev/d3-hierarchy",
         "d3-interpolate": "https://cdn.skypack.dev/d3-interpolate",
         "d3-shape": "https://cdn.skypack.dev/d3-shape",
         "d3-zoom": "https://cdn.skypack.dev/d3-zoom"
