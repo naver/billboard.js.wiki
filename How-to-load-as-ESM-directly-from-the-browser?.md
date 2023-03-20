@@ -57,7 +57,16 @@ $ npm i billboard.js
 
 ### Step 2
 
-Specify and maps all necessary modules.
+Create a HTML file and specify and maps all necessary modules.
+
+> Project's structure will be similar as follows.
+> ```
+> / (project's root)
+> ├── node_modules/
+> │   ├── billboard.js/
+> │   ├── ...
+> └── chart.html
+> ```
 
 ```html
 <script type="importmap"> 
