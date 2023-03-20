@@ -64,6 +64,7 @@ Create a HTML file and specify and maps all necessary modules.
 > / (project's root)
 > ├── node_modules/
 > │   ├── billboard.js/
+> │   ├── ...
 > │   └── ...
 > └── chart.html
 > ```
