@@ -129,4 +129,4 @@ If you have reviewed and applied all of the above steps, you're done!
 
 > **Bear in mind:**<br>
 > Not every detail is exactly the same as C3.js', because there are changes caused by D3 v4 from the previous version.<br>
-> These differences will be taken ino future considerations, if needed by the community.
+> These differences will be taken as future considerations, if needed by the community.
