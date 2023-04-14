@@ -66,6 +66,10 @@ List of [Companies](#companies), [Applications](#applications) and [Projects](#p
 
 ## Applications
 
+- #### [GitLens](https://github.com/gitkraken/vscode-gitlens/blob/640d3f6599a97bdb0be431d9182587b805337fb4/package.json#L13608)
+  > Supercharge Git inside VS Code and unlock untapped knowledge within each repository — Visualize code authorship at a glance via Git blame annotations and CodeLens, seamlessly navigate and explore Git repositories, gain valuable insights via rich visualizations and powerful comparison commands, and so much more
+
+
 - #### [Ludus](https://ludus.one/)
   > Ludus is an advanced presentation tool for creative professionals. It's like Sketch and Keynote had a baby in the cloud.<br>
   > Finally, yes, we integrated billboard.js to let you quickly build charts based on the Markdown and CSV formats - [Hey! It’s been a long time, buddy!
