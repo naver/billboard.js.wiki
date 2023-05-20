@@ -40,6 +40,10 @@ The tentative release schedule is on every 3 months.
 
 Estimated Date | Planned Version | Main Goal
 :---: | :---: | :---:
+Nor,Dec/2023 | 3.11 | 
+Sep/2023 | 3.10 | 
+Jun/2023 | 3.9 | Arc needle support
+Mar/2023 | 3.8 | Inverted x Axis
 Dec/2022 | 3.7 | Treemap type support
 Sep/2022 | 3.6 | React wrapper
 Jun/2022 | 3.5 | perf enhancements
