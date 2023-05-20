@@ -54,6 +54,8 @@ Jun/2021 | 3.1 |
 Mar/2021 | 3.0 | D3.js v6 Support
 Jan/2021 | 2.2 |
 
+> Checkout [changelog](https://github.com/naver/billboard.js/blob/master/CHANGELOG.md) for the detailed previous updates history.
+
 
 ### Patch
 Whenever and according the importance, the patch will be released when is necessary.
