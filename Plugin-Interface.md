@@ -62,9 +62,13 @@ class Plugin {
   For all plugins are recommended(but not mandatory) to extend Plugin class (src/plugin/Plugin.js).
   > If you want your plugin to be distributed with `billboard.js` official package, you must extend `Plugin` class.
   ```js
+  // importing from billboar.js cloned project
   import Plugin from "../Plugin";
 
-  export default class Stanford extends Plugin {
+  // importing from billbord.js npm package
+  // import Plugin from "billboard.js/src/Plugin/Plugin";
+
+  export default class MyPlugin extends Plugin {
       ...
   }
   ```
@@ -180,6 +184,14 @@ As an example, take a look on below plugins implementation from master.
 ### 2) As being an independent plugin
 
 Basically, there's no any restriction (except lifecycle hook) if you opt develop as an independent plugin.
+
+```js
+import Plugin from "billboard.js/src/Plugin/Plugin";
+
+export default class MyPlugin extends Plugin {
+    ...
+}
+```
 
 The package name for plugin can be any, but to be distinguished is recommended put `billboardjs-plugin-` as prefix.
 > billboardjs-plugin-$PLUGIN-NAME
