@@ -1,7 +1,7 @@
 # Screenshot of each Themes
 
 - In order of: 
-  default &rarr; insight &rarr; graph &rarr; datalab
+  default → insight → graph → datalab → dark
 
 ## Color patterns
 <img width="698" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/7cf743e8-2c9f-4e59-b66b-e9bb72e13d0d">
