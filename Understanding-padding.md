@@ -12,6 +12,7 @@
 
 - Padding value will start from the chart shape's area.
 - Specifying all direction's value as 0(zero), will make axes to be hidden.
+  - If want remove axes letting only chart shape visible, use `padding=false` instead.
 
 ```js
 padding: {
@@ -28,6 +29,17 @@ padding: {
 > - Hence, when legend element is visible, specifying `padding.bottom=0` will not behave hiding bottom area.
 >   - If want legend element to be hidden, set `legend.show=false`.
 > <img width="688" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/c93c0caf-3ed9-40bd-a7b5-3d4089e6262b">
+
+# `padding=false`
+
+If just wants remove all other elements, rather than adjusting with padding values, use `padding=false` instead.
+
+```js
+padding: false
+```
+
+<img width="688" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/d6c2e9c2-b6a8-44ff-8b6b-133b1bf61d77">
+
 
 # 'Fit' padding
 
