@@ -1,3 +1,4 @@
+> ⚠️ The below criteria accurately applied from v3.10.0
 
 # Default padding
 
