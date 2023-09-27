@@ -61,9 +61,9 @@ padding: {
 
 ## Specifying padding values
 
-- Padding value will start from the 'fit' mode state.
-- Specifying all direction's value as 0(zero), will stay same as the 'fit' mode state.
-- It means, all padding values will be increased starting from the 'fit' mode state.
+- Padding value will start from the 'fit' mode state, relatively.
+- Specifying all direction's value as 0(zero), will stay same as the 'fit' mode initial state.
+- All padding values will be increased starting from the 'fit' mode initial state.
   - The below example shows, all padding directions are given `20px`, and paddings are set starting from visible element's position.
 
 ```js
