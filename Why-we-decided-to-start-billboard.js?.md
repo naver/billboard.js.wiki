@@ -17,6 +17,19 @@ We also tried to contribute some new features, but soon figured out that the pro
 
 > But luckily enough, we found some activities going on for the next release on C3.js(ref. [Refactoring Plan](https://github.com/c3js/c3/issues/2033)).
 
+**UPDATE:**<br>
+Unfortunately, C3.js refactory plan didn't go well and project returned to uncertainty state.<br>
+Once agin, discontinuity and worries arose among users and we wanted to gather the efforts to billboard.js. 
+
+Hence, we wrote an open letter to maintainers and to the community proposing to 'unifying efforts'
+- [Open Letter: Dear C3.js & the community from billboard.j](https://github.com/c3js/c3/issues/2831)
+
+The attempt didn't go well, and finally C3.js maintainer left a short comment on one of the project issue, expressing the discontinuation of the C3.js project.
+
+> We currently stop maintaining the repo. Please consider using billboard.js
+> - https://github.com/c3js/c3/issues/2866#issuecomment-1129582495
+
+
 ## What is the goal of billboard.js?
 We worked very hard to solve the issues below for the first release.
 
@@ -30,3 +43,4 @@ We worked very hard to solve the issues below for the first release.
 
 This is just the beginning, and we know it isn't perfect.<br>
 But with your attention and participation, we'll keep going further.
+
