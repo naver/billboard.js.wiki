@@ -4,17 +4,18 @@
   default → insight → graph → datalab → dark
 
 ## Color patterns
-<img width="698" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/7cf743e8-2c9f-4e59-b66b-e9bb72e13d0d">
+<img width="680" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/1da5aa69-5520-49cf-88e2-2e38ba34ac41">
+
 
 ## Axis, Legend & Tooltip
-![image](https://github.com/naver/billboard.js/assets/2178435/14f7d2ac-63d1-4de2-9f7c-299f22a1c8cb)
+<img width="1021" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/02bf4414-db68-4f0c-936e-9f39edcf8e43">
+
 
 ## Data Point & Grid
-![image](https://github.com/naver/billboard.js/assets/2178435/14936d2a-67c7-49a7-af97-fcf9c3b90824)
+<img width="332" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/8556cdb0-d61a-4834-b119-a95ef48cf4e7">
 
 
 ## Pie
-
-![image](https://github.com/naver/billboard.js/assets/2178435/3bc57c48-b06a-47c6-bcff-db0be63a42a2)
+<img width="1290" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/00be0201-3fcb-443e-8cf2-2698d3c87c0e">
 
 
