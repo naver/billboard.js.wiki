@@ -28,7 +28,7 @@ axis: {
 :---: | :---:| :---:
 Demo | https://jsfiddle.net/netil/0kbq419d/14/ | https://jsfiddle.net/netil/0kbq419d/22/
 Screenshot | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/ab5b26cc-a9f6-4b65-8006-aa1378e338a7"> | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/ddb1e81b-4cde-4c89-8c41-26e879332f58">
-Observation | y axis vertical line remain shown<br>y2 axis vertical line remain shown<br>x axis remain shown completely with the legend | - y axis vertical line remain shown<br>- y2 axis vertical line remain shown<br>- x axis remain shown completely with the legend
+Observation | - y axis vertical line remain shown<br>- y2 axis vertical line remain shown<br>- x axis remain shown completely with the legend | - y axis vertical line remain shown<br>- y2 axis vertical line remain shown<br>- x axis remain shown completely with the legend
 
 
 
