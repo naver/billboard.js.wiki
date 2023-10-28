@@ -1,4 +1,63 @@
-> ⚠️ The below criteria accurately applied starting from v3.10.0
+> ⚠️ The below criteria accurately applied starting from v3.10.0<br>
+> There're remained inconsistency and will try to make adjustments in the future release.
+
+<details>
+<summary>Inconsistency of padding on previous versions (click to expand)</summary>
+
+## Why stayed as is?
+- The inconsistency stayed from the legacy(from the start of the fork).
+- Adjusting it is extremely risky and hard, because it will affect entire chart rendering position.
+  Also can break backward compatibility.
+
+## General condition 
+
+```js
+padding: {
+   top: 0, bottom: 0, left: 0, right: 0
+},
+axis: {
+   x: {show: true},
+   y: {show: true},
+   y2: {show: true},
+}
+```
+
+## v1.12
+
+&nbsp; | Non rotated axis | Rotated Axis
+:---: | :---:| :---:
+Demo | https://jsfiddle.net/netil/0kbq419d/14/ | https://jsfiddle.net/netil/0kbq419d/22/
+Screenshot | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/ab5b26cc-a9f6-4b65-8006-aa1378e338a7"> | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/ddb1e81b-4cde-4c89-8c41-26e879332f58">
+Observation | y axis vertical line remain shown<br>y2 axis vertical line remain shown<br>x axis remain shown completely with the leg | - y axis vertical line remain shown<br>- y2 axis vertical line remain shown<br>- x axis remain shown completely with the legend
+
+
+
+## v2.1.4
+
+&nbsp; | Non rotated axis | Rotated Axis
+:---: | :---:| :---:
+Demo | https://jsfiddle.net/netil/0kbq419d/20/ | https://jsfiddle.net/netil/0kbq419d/24/
+Screenshot | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/90772458-2c04-47f5-9b46-24acc6445849"> | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/489a341f-0ea7-4a23-9d8d-f4c09add6365">
+Observation | - y axis is hidden completely<br>- y2 axis vertical line remain shown<br>- x axis remain shown completely with the legend | - y/y2 axes are fully shown<br>- x axis is hidden
+
+## v3.5
+
+&nbsp; | Non rotated axis | Rotated Axis
+:---: | :---:| :---:
+Demo | https://jsfiddle.net/netil/0kbq419d/18/ | https://jsfiddle.net/netil/0kbq419d/26/
+Screenshot | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/3bfe25e8-8a64-486f-b28a-b46c60b60d69"> | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/71106241-80bb-4499-87fa-d5ca99258263">
+Observation | - y axis is hidden completely<br>- y2 axis vertical line remain shown<br>- x axis remain shown completely with the legend | - y/y2 axes are fully shown<br>- x axis is hidden
+
+## General Direction
+- when padding set to 0, it should starting from shape area
+  - in this case, in the condition where axes are shown, they should be hidden
+- in the previous version, legend visibility remained visible even padding set to 0, because of legend height.
+  - to keep this behavior, legend will be excluded from padding calculation.
+  - if need control legend visibility, it can be easily manipulated by option: `legend.show=false`.
+</details>
+
+
+-----------
 
 # Default padding
 
