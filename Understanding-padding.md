@@ -52,7 +52,7 @@ Observation | - y axis is hidden completely<br>- y2 axis vertical line remain sh
 - when padding set to 0, it should starting from shape area
   - in this case, in the condition where axes are shown, they should be hidden
 - in the previous version, legend visibility remained visible even padding set to 0, because of legend height.
-  - to keep this behavior, legend will be excluded from padding calculation.
+  - to keep this behavior, legend will be excluded from the padding calculation.
   - if need control legend visibility, it can be easily manipulated by option: `legend.show=false`.
 </details>
 
