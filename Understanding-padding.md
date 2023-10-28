@@ -5,7 +5,7 @@
 <summary>Inconsistency of padding on previous versions (click to expand)</summary>
 
 ## Why stayed as is?
-- The inconsistency stayed from the legacy(from the start of the fork).
+- The inconsistency of padding application stayed from the legacy(from the start of the fork).
 - Adjusting it is extremely risky and hard, because it will affect entire chart rendering position.
   Also can break backward compatibility.
 
