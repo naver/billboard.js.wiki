@@ -38,7 +38,7 @@ b) without legend (`legend.show=false`)
 :---: | :---:| :---:
 Demo | https://jsfiddle.net/netil/0kbq419d/36/ | https://jsfiddle.net/netil/0kbq419d/37/
 Screenshot | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/f5e25a84-3889-4fc6-8349-951395f14702"> | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/c48801c3-6298-407b-ba97-5a2ae96f3fde">
-Observation | - `padding.bottom=0`, but x axis remain shown<br>- removed dimension where legend occupied | render same as `with legend` case, but legend is hidden
+Observation | - `padding.bottom=0`, but x axis remain shown<br>- removed the space where legend occupied | render same as `with legend` case, but legend is hidden
 
 ## v2.1.4
 
@@ -56,7 +56,7 @@ b) without legend (`legend.show=false`)
 :---: | :---:| :---:
 Demo | https://jsfiddle.net/netil/0kbq419d/39/ | https://jsfiddle.net/netil/0kbq419d/41
 Screenshot | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/a7e7a847-b05a-4030-ab05-d9dacff66305"> | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/dd58c108-07fb-4854-9a6f-af5194d52acc">
-Observation | - `padding.bottom=0`, but x axis remain shown<br>- removed dimension where legend occupied | render same as `with legend` case, but legend is hidden
+Observation | - `padding.bottom=0`, but x axis remain shown<br>- removed the space where legend occupied | render same as `with legend` case, but legend is hidden
 
 
 ## v3.5
@@ -75,7 +75,7 @@ b) without legend (`legend.show=false`)
 :---: | :---:| :---:
 Demo | https://jsfiddle.net/netil/0kbq419d/43/ | https://jsfiddle.net/netil/0kbq419d/44/
 Screenshot | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/eb40ccee-82cc-4fa0-a979-46969513ecf0"> | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/de086b5d-0de3-470f-a259-a88ba2c2781e">
-Observation | - `padding.bottom=0`, but x axis remain shown<br>- removed dimension where legend occupied | render same as `with legend` case, but legend is hidden
+Observation | - `padding.bottom=0`, but x axis remain shown<br>- removed the space where legend occupied | render same as `with legend` case, but legend is hidden
 
 
 ## General Direction
