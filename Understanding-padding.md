@@ -24,15 +24,25 @@ axis: {
 
 ## v1.12
 
+a) with legend
+
 &nbsp; | Non rotated axis | Rotated Axis
 :---: | :---:| :---:
 Demo | https://jsfiddle.net/netil/0kbq419d/14/ | https://jsfiddle.net/netil/0kbq419d/22/
 Screenshot | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/ab5b26cc-a9f6-4b65-8006-aa1378e338a7"> | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/ddb1e81b-4cde-4c89-8c41-26e879332f58">
 Observation | - y axis vertical line remain shown<br>- y2 axis vertical line remain shown<br>- x axis remain shown completely with the legend | - y axis vertical line remain shown<br>- y2 axis vertical line remain shown<br>- x axis remain shown completely with the legend
 
+b) without legend (`legend.show=false`)
 
+&nbsp; | Non rotated axis | Rotated Axis
+:---: | :---:| :---:
+Demo | https://jsfiddle.net/netil/0kbq419d/36/ | https://jsfiddle.net/netil/0kbq419d/37/
+Screenshot | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/f5e25a84-3889-4fc6-8349-951395f14702"> | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/c48801c3-6298-407b-ba97-5a2ae96f3fde">
+Observation | padding.bottom=0, but x axis remain shown | render same as `with legend` case, but legend is hidden
 
 ## v2.1.4
+
+a) with legend
 
 &nbsp; | Non rotated axis | Rotated Axis
 :---: | :---:| :---:
@@ -40,13 +50,33 @@ Demo | https://jsfiddle.net/netil/0kbq419d/20/ | https://jsfiddle.net/netil/0kbq
 Screenshot | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/90772458-2c04-47f5-9b46-24acc6445849"> | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/489a341f-0ea7-4a23-9d8d-f4c09add6365">
 Observation | - y axis is hidden completely<br>- y2 axis vertical line remain shown<br>- x axis remain shown completely with the legend | - y/y2 axes are fully shown<br>- x axis is hidden
 
+b) without legend (`legend.show=false`)
+
+&nbsp; | Non rotated axis | Rotated Axis
+:---: | :---:| :---:
+Demo | https://jsfiddle.net/netil/0kbq419d/39/ | https://jsfiddle.net/netil/0kbq419d/41
+Screenshot | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/a7e7a847-b05a-4030-ab05-d9dacff66305"> | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/dd58c108-07fb-4854-9a6f-af5194d52acc">
+Observation | padding.bottom=0, but x axis remain shown | render same as `with legend` case, but legend is hidden
+
+
 ## v3.5
+
+a) with legend
 
 &nbsp; | Non rotated axis | Rotated Axis
 :---: | :---:| :---:
 Demo | https://jsfiddle.net/netil/0kbq419d/18/ | https://jsfiddle.net/netil/0kbq419d/26/
 Screenshot | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/3bfe25e8-8a64-486f-b28a-b46c60b60d69"> | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/71106241-80bb-4499-87fa-d5ca99258263">
 Observation | - y axis is hidden completely<br>- y2 axis vertical line remain shown<br>- x axis remain shown completely with the legend | - y/y2 axes are fully shown<br>- x axis is hidden
+
+b) without legend (`legend.show=false`)
+
+&nbsp; | Non rotated axis | Rotated Axis
+:---: | :---:| :---:
+Demo | https://jsfiddle.net/netil/0kbq419d/43/ | https://jsfiddle.net/netil/0kbq419d/44/
+Screenshot | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/eb40ccee-82cc-4fa0-a979-46969513ecf0"> | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/de086b5d-0de3-470f-a259-a88ba2c2781e">
+Observation | padding.bottom=0, but x axis remain shown | render same as `with legend` case, but legend is hidden
+
 
 ## General Direction
 - when padding set to 0, it should starting from shape area
