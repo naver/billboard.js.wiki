@@ -87,8 +87,26 @@ Observation | - `padding.bottom=0`, but x axis remain shown<br>- removed the spa
 - in the previous version, legend visibility remained visible even padding set to 0, because of legend height.
   - to keep this behavior, legend will be excluded from the padding calculation.
   - if need control legend visibility, it can be easily manipulated by option: `legend.show=false`.
-</details>
 
+## v3.10.3
+
+a) with legend
+
+&nbsp; | Non rotated axis | Rotated Axis
+:---: | :---:| :---:
+Demo | https://jsfiddle.net/netil/0kbq419d/50/ | https://jsfiddle.net/netil/0kbq419d/52/
+Screenshot | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/930c0a68-2c81-4d42-bac4-7ec815f7a868"> | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/0b7a5153-4142-49f1-a1e0-ec482dc087d3">
+Observation | - y/2 axes are hidden completely<br>- part of x axis remain shown with the legend, due to the legend's height | - x/y2 axes are hidden completely<br>- part of y axis remain shown with the legend, due to the legend's height
+
+b) without legend (`legend.show=false`)
+
+&nbsp; | Non rotated axis | Rotated Axis
+:---: | :---:| :---:
+Demo | https://jsfiddle.net/netil/0kbq419d/48/ | https://jsfiddle.net/netil/0kbq419d/49/
+Screenshot | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/f8455615-8b7f-479c-9607-dcebdb0dae65"> | <img width="500" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/d970e687-08b7-49ee-872a-245a7b381fe7">
+Observation | all axes are hidden completely | all axes are hidden completely
+
+</details>
 
 -----------
 
