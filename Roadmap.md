@@ -3,6 +3,17 @@ These are rough future plans of new features and updates.
 > If anyone has some opinions to tell us, please feel free to do that opening an issue :)<br>
 > We're always welcoming that!
 
+## New chart types
+- Funnel ([#3449](https://github.com/naver/billboard.js/issues/3449)
+- ~~Treemap~~ ([#123](https://github.com/naver/billboard.js/issues/123))
+- ~~Candlestick ([#76](https://github.com/naver/billboard.js/issues/76))~~
+- ~~Polar ([#2594](https://github.com/naver/billboard.js/pull/2594))~~
+- ~~Sparkline ([#2285](https://github.com/naver/billboard.js/issues/2285))~~
+- more? ...
+
+## Multi rendering path
+- Provide `canvas` rendering path
+
 ## Framework supports
 
 Provide a simple component wrapper to be used on popular frameworks.
@@ -18,13 +29,6 @@ Add new useful options to bring more functionalities.
 
 ## Theming
 - ~~Provide theme style using different CSS ([#241](https://github.com/naver/billboard.js/issues/241))~~
-
-## New chart types
-- ~~Treemap~~ ([#123](https://github.com/naver/billboard.js/issues/123))
-- ~~Candlestick ([#76](https://github.com/naver/billboard.js/issues/76))~~
-- ~~Polar ([#2594](https://github.com/naver/billboard.js/pull/2594))~~
-- ~~Sparkline ([#2285](https://github.com/naver/billboard.js/issues/2285))~~
-- more? ...
 
 ## Support of extension/plugin system
 
