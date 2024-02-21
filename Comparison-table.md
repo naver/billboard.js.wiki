@@ -475,4 +475,6 @@ Release Frequency | Minor: 4<br>Patch: 15| Minor: 3<br>Patch: 6 | Minor: 2 | Maj
 Methods & Options<sup>(1)</sup> | 255+ | [108+](https://www.chartjs.org/docs/latest/api/) | [55+](https://echarts.apache.org/en/option.html) | [46+](https://recharts.org/en-US/api/AreaChart) | [30+](https://plotly.com/javascript/configuration-options/) | [78+](https://frappeframework.com/docs/user/en/api)
 
 > The above data is taken on 21st Feb, 2024.<br>
-> <sup>(1)</sup> Some libraries API doc aren't clear to get exact number and it can be an estimation counted manually.
+> <sup>(1)</sup> Some libraries API doc aren't clear to get exact number and it can be an estimation counted manually.<br><br>
+> Alternative Ref. [Wikipedia: Comparison of JavaScript charting libraries
+](https://en.wikipedia.org/wiki/Comparison_of_JavaScript_charting_libraries)
