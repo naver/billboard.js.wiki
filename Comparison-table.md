@@ -468,7 +468,7 @@ chart.renderTo('#container');
 
 ## 2024 Version
 
-&nbsp; | billboard.js | chart.js | Apache echarts | Recharts | Plotly | Frappe
+&nbsp; | billboard.js | [Chart.js](https://github.com/chartjs/Chart.js) | [Apache Echarts](https://github.com/ecomfe/echarts) | [Recharts](https://github.com/recharts/recharts) | [plotly.js](https://github.com/plotly/plotly.js) | [Frappe Charts](https://github.com/frappe/charts)
 :---: | :---: | :---: | :---: | :---: | :---:| :---:
 Supported Types<sup>(1)</sup> | [18](https://naver.github.io/billboard.js/release/latest/doc/Options.html#.data%25E2%2580%25A4types)  | [9](https://www.chartjs.org/docs/latest/charts/area.html) | [27](https://echarts.apache.org/en/index.html) | [9](https://recharts.org/en-US/examples) | [40](https://plotly.com/javascript/) |  [7](https://github.com/frappe/charts/tree/master/src/js/charts)
 Release Frequency<sup>(2)</sup> | Minor: 4<br>Patch: 15| Minor: 3<br>Patch: 6 | Minor: 2 | Major: 1<br>Minor: 10<br>Patch: 20 | Minor: 10<br>Patch: 14 | 0
