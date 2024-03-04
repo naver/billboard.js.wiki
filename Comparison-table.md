@@ -9,8 +9,10 @@ Methods & Options<sup>(1)</sup> | 255+ | [108+](https://www.chartjs.org/docs/lat
 > The above data is taken on 21st Feb, 2024.<br>
 > <sup>(1)</sup> Some libraries API doc aren't clear to get exact number and it can be an estimation counted manually.<br>
 > <sup>(2)</sup> Frequency in a year of 2023.<br><br>
-> Alternative Ref. [Wikipedia: Comparison of JavaScript charting libraries
+> Alternative Refs.
+> - [Wikipedia: Comparison of JavaScript charting libraries
 ](https://en.wikipedia.org/wiki/Comparison_of_JavaScript_charting_libraries)
+> - [Chart.js: Comparison with Other Charting Libraries](https://www.chartjs.org/docs/2.9.4/notes/comparison.html)
 
 # 2017 Version
 
