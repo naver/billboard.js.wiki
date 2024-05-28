@@ -4,7 +4,7 @@ These are rough future plans of new features and updates.
 > We're always welcoming that!
 
 ## New chart types
-- Funnel ([#3449](https://github.com/naver/billboard.js/issues/3449))
+- ~~Funnel~~ ([#3449](https://github.com/naver/billboard.js/issues/3449))
 - ~~Treemap~~ ([#123](https://github.com/naver/billboard.js/issues/123))
 - ~~Candlestick ([#76](https://github.com/naver/billboard.js/issues/76))~~
 - ~~Polar ([#2594](https://github.com/naver/billboard.js/pull/2594))~~
