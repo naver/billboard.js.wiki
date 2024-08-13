@@ -7,7 +7,7 @@ Methods & Options<sup>(1)</sup> | [255+](https://naver.github.io/billboard.js/re
 Release Frequency<sup>(2)</sup> | Minor: 4<br>Patch: 15| Minor: 3<br>Patch: 6 | Minor: 2 | Major: 1<br>Minor: 10<br>Patch: 20 | Minor: 10<br>Patch: 14 | 0
 
 > [!NOTE]
-> The above data is taken on 21st Feb, 2024.<br>
+> The above data are taken on 21st Feb, 2024.<br>
 > <sup>(1)</sup> Some libraries API doc aren't clear to get exact number and it can be an estimation counted manually.<br>
 > <sup>(2)</sup> Frequency in a year of 2023.<br><br>
 > Alternative Refs.
