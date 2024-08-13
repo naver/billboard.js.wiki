@@ -6,6 +6,7 @@ Supported Types<sup>(1)</sup> | [18](https://naver.github.io/billboard.js/releas
 Methods & Options<sup>(1)</sup> | [255+](https://naver.github.io/billboard.js/release/latest/doc/) | [108+](https://www.chartjs.org/docs/latest/api/) | [55+](https://echarts.apache.org/en/option.html) | [46+](https://recharts.org/en-US/api/AreaChart) | [30+](https://plotly.com/javascript/configuration-options/) | [78+](https://frappeframework.com/docs/user/en/api)
 Release Frequency<sup>(2)</sup> | Minor: 4<br>Patch: 15| Minor: 3<br>Patch: 6 | Minor: 2 | Major: 1<br>Minor: 10<br>Patch: 20 | Minor: 10<br>Patch: 14 | 0
 
+> [!NOTE]
 > The above data is taken on 21st Feb, 2024.<br>
 > <sup>(1)</sup> Some libraries API doc aren't clear to get exact number and it can be an estimation counted manually.<br>
 > <sup>(2)</sup> Frequency in a year of 2023.<br><br>
@@ -36,6 +37,7 @@ Release Frequency<sup>(2)</sup> | Minor: 4<br>Patch: 15| Minor: 3<br>Patch: 6 | 
 - npmcharts: [npm downlaods comparison](https://npmcharts.com/compare/chartist,plotly.js,highcharts,taucharts,c3,nvd3,billboard.js,echarts,chart.js,britecharts?minimal=true)
 - [Compare the Best Javascript Chart Libraries of 2017](https://blog.sicara.com/compare-best-javascript-chart-libraries-2017-89fbe8cb112d)
 
+> [!NOTE]
 > <sup>(1)</sup> [I'm **switching over my charts from nvd3 to billboard.js** since the documentation of the API's is much more thorough.](https://github.com/naver/billboard.js/issues/166)<br>
 > <sup>(3)</sup> Indicators are measured at Nov. 1st, 2017.
 
