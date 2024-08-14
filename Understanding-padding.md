@@ -1,4 +1,5 @@
-> ⚠️ The below criteria accurately applied starting from v3.10.0<br>
+> [!WARNING]
+> The below criteria accurately applied starting from v3.10.0<br>
 > There're remained inconsistency and will try to make adjustments in the future release.
 
 <details>
