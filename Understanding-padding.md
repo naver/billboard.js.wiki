@@ -136,7 +136,8 @@ padding: {
 ```
 <img width="688" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/36ac9e1d-cd56-4906-8ac7-7bac5eab85c0">
 
-> ⚠️ NOTE: legend element is "excluded" from the padding calculation.
+> [!NOTE]
+> Legend element is "excluded" from the padding calculation.
 > - On `padding` dimension, legend element isn't included.
 > - Hence, when legend element is visible, specifying `padding.bottom=0` will not behave hiding bottom area.
 >   - If want legend element to be hidden, set `legend.show=false`.
