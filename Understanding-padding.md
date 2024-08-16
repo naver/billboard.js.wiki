@@ -153,7 +153,8 @@ padding: false
 
 <img width="688" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/d6c2e9c2-b6a8-44ff-8b6b-133b1bf61d77">
 
-> 💡 [online example](https://naver.github.io/billboard.js/demo/#ChartOptions.Padding)
+> [!TIP]
+> [online example](https://naver.github.io/billboard.js/demo/#ChartOptions.Padding)
 
 # 'Fit' padding
 
@@ -169,7 +170,8 @@ padding: {
 
 <img width="688" alt="image" src="https://github.com/naver/billboard.js/assets/2178435/e6b8c01a-cb5c-497b-b171-4512dff6c36c">
 
-> 💡 [online example](https://naver.github.io/billboard.js/demo/#ChartOptions.FitPadding)
+> [!TIP]
+> [online example](https://naver.github.io/billboard.js/demo/#ChartOptions.FitPadding)
 
 ## Specifying padding values
 
