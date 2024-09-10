@@ -40,7 +40,10 @@ The tentative release schedule is on every 3 months.
 
 Estimated Date | Planned Version | Main Goal
 :---: | :---: | :---:
-Nor,Dec/2023 | 3.11 | 
+Dec/2024 | 3.14 | 
+Aug/2024 | 3.13 | area-step-range type
+May/2024 | 3.12 | Funnel type, babel -> esbuild
+Feb/2024 | 3.11 | 
 Sep/2023 | 3.10 | 
 Jun/2023 | 3.9 | Arc needle support
 Mar/2023 | 3.8 | Inverted x Axis
