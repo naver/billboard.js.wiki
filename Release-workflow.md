@@ -40,7 +40,7 @@ The tentative release schedule is on every 3 months.
 
 Estimated Date | Planned Version | Main Goal
 :---: | :---: | :---:
-Dec/2024 | 3.14 | 
+Oct/2024 | 3.14 | 
 Aug/2024 | 3.13 | area-step-range type
 May/2024 | 3.12 | Funnel type, babel -> esbuild
 Feb/2024 | 3.11 | 
