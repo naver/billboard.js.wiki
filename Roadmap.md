@@ -12,7 +12,7 @@ These are rough future plans of new features and updates.
 - more? ...
 
 ## Multi rendering path
-- Provide `canvas` rendering path
+- ~~Provide `canvas` rendering path~~
 
 ## Framework supports
 
